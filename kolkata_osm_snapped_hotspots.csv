@@ -1,0 +1,27 @@
+cluster_id,incidents,peak_pct,avg_risk,orig_lat,orig_lon,areas,snapped_road,highway_class,snap_dist_m,arterials_within_500m,nearby_corridors,snapped_lat,snapped_lon
+6,26,50.0,0.532,22.4978,88.36397,"Rajendra Prasad Colony, Dhakuria",Prince Anwar Shah Road,secondary,497.1,1,Prince Anwar Shah Road,22.50227,88.36345
+2,25,68.0,0.54,22.57774,88.35898,"Baithakkhana, Chandni Chowk East",Zakaria Street,secondary,73.4,41,"Colootola Street, Rabindra Sarani, Zakaria Street",22.57708,88.35888
+0,16,56.2,0.536,22.53837,88.4465,East Kolkata Wetlands,Basanti Highway,primary,1329.8,0,Basanti Highway,22.52639,88.44555
+15,15,53.3,0.581,22.48469,88.38938,Baghajatin,Eastern Metropolitan Bypass,primary,289.0,7,"Eastern Metropolitan Bypass Flyover, Eastern Metropolitan Bypass",22.48342,88.39183
+20,15,20.0,0.48,22.51234,88.25509,Santoshpur,Batanagar Flyover,secondary,592.0,0,Batanagar Flyover,22.50716,88.25652
+14,14,50.0,0.629,22.65626,88.29512,Kolkata Urban,NH19,motorway,1161.8,0,NH19,22.6582,88.30624
+11,12,58.3,0.506,22.55779,88.33902,"Esplanade, Maidan",Strand Road,secondary,533.6,0,Strand Road,22.56172,88.33603
+3,12,41.7,0.598,22.4748,88.33146,"Thakurpukur, Moore Avenue",Mahatma Gandhi Road,secondary,798.8,0,Mahatma Gandhi Road,22.47621,88.33907
+4,11,45.5,0.493,22.62687,88.36591,Cossipore,Barrackpore Trunk Road,primary,1310.2,0,Barrackpore Trunk Road,22.62751,88.37863
+18,11,63.6,0.693,22.4851,88.44289,"Nayabad, Kantipota",Unnamed Secondary,secondary,91.1,1,Unnamed Secondary,22.48563,88.44221
+7,10,100.0,0.555,22.53569,88.3552,"Bhowanipore, Ballygunge",Sarat Bose Road,secondary,122.9,19,"Sarat Bose Road, Lansdowne Road (Sarat Bose Road)",22.53613,88.3541
+9,9,55.6,0.488,22.52066,88.40751,Kasbah North,Anandapur High Road,secondary,789.1,0,Anandapur High Road,22.51576,88.41308
+5,9,33.3,0.606,22.61701,88.21542,Kolkata Urban,Saraswati River,secondary,790.2,0,Saraswati River,22.61822,88.22299
+1,8,37.5,0.6,22.57226,88.44691,Kolkata Urban,Unnamed Primary,primary,972.9,0,Unnamed Primary,22.58103,88.44632
+8,8,37.5,0.635,22.48736,88.42527,"Ranabhutia, Kantipota",Unnamed Secondary,secondary,972.0,0,Unnamed Secondary,22.48292,88.43341
+21,8,50.0,0.609,22.58648,88.37665,"Narkeldanga, Circular Canal",Raja Dinendra Street,secondary,26.9,36,"Raja Dinendra Street, Raja Rammohan Sarani, Vivekananda Road",22.58648,88.37691
+23,8,50.0,0.525,22.59841,88.24491,Kolkata Urban,Saraswati River,secondary,18.8,3,Saraswati River,22.59844,88.24473
+10,8,12.5,0.485,22.5482,88.39728,"Tapuriaghat, Tangra North",Eastern Metropolitan Bypass,primary,259.0,10,"Eastern Metropolitan Bypass, SH3, Maa Flyover",22.54729,88.3996
+17,7,14.3,0.629,22.54339,88.22854,Kolkata Urban,Satyen Bose Road,secondary,1897.0,0,Satyen Bose Road,22.56051,88.22775
+16,7,71.4,0.579,22.56027,88.49485,Kolkata Urban,New Town Road,primary,159.1,8,New Town Road,22.55899,88.49415
+12,7,100.0,0.696,22.58261,88.39318,Maniktala,CIT Road,primary,189.9,22,"CIT Road, Satin Sen Sarani",22.583,88.39138
+13,7,57.1,0.564,22.47139,88.39641,"Baghajatin, Panchasayar",Unnamed Secondary,secondary,537.0,0,Unnamed Secondary,22.46657,88.39699
+19,7,42.9,0.664,22.6739,88.27533,Kolkata Urban,SH15,primary,470.9,1,SH15,22.67383,88.27991
+22,7,42.9,0.557,22.44167,88.37473,Kolkata Urban,Boral Main Road,secondary,32.3,1,Boral Main Road,22.44168,88.37442
+25,7,0.0,0.48,22.46524,88.2917,Thakurpukur,Unnamed Secondary,secondary,1181.1,0,Unnamed Secondary,22.45637,88.29808
+24,6,66.7,0.557,22.57111,88.3869,Narkeldanga,Narkeldanga Main Road,secondary,189.8,17,"CIT Road, Hem Chandra Naskar Road, Narkeldanga Main Road",22.57276,88.38744
