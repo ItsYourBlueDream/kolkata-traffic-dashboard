@@ -1,0 +1,25 @@
+Target,Feature,Importance
+High Congestion (Red Tier),hour,0.136
+High Congestion (Red Tier),y_m,0.123
+High Congestion (Red Tier),dist_to_arterial_m,0.1205
+High Congestion (Red Tier),x_m,0.1178
+High Congestion (Red Tier),hour_cos,0.1011
+High Congestion (Red Tier),is_peak_hour,0.0813
+High Congestion (Red Tier),hour_sin,0.0737
+High Congestion (Red Tier),arterials_within_400m,0.0443
+High Congestion (Red Tier),road_type_highway,0.0146
+High Congestion (Red Tier),road_type_urban,0.0143
+High Congestion (Red Tier),road_type_rural,0.0132
+High Congestion (Red Tier),day_of_week_Wednesday,0.0131
+High Accident Risk (Red Tier),is_peak_hour,0.1992
+High Accident Risk (Red Tier),visibility_low,0.0998
+High Accident Risk (Red Tier),y_m,0.078
+High Accident Risk (Red Tier),x_m,0.0759
+High Accident Risk (Red Tier),dist_to_arterial_m,0.0746
+High Accident Risk (Red Tier),hour_cos,0.0705
+High Accident Risk (Red Tier),hour,0.0627
+High Accident Risk (Red Tier),hour_sin,0.0626
+High Accident Risk (Red Tier),visibility_high,0.0574
+High Accident Risk (Red Tier),weather_clear,0.0464
+High Accident Risk (Red Tier),arterials_within_400m,0.0346
+High Accident Risk (Red Tier),weather_fog,0.019

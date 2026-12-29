@@ -1,0 +1,46 @@
+time_window,cluster_id,incidents,lat,lon,avg_risk,nearest_road,areas,windows_active,persistence_type
+Morning Rush (07:00-11:59),0,6,22.62993,88.3778,0.568,Barrackpore Trunk Road,Cossipore,2,Recurring Rush Corridor
+Morning Rush (07:00-11:59),1,6,22.5436,88.45211,0.592,Basanti Highway,East Kolkata Wetlands,2,Recurring Rush Corridor
+Morning Rush (07:00-11:59),2,8,22.52,88.33602,0.608,Alipore Road,"Alipore, Kalighat",1,Single-Window Surge
+Morning Rush (07:00-11:59),3,4,22.60172,88.2496,0.763,NH16,Kolkata Urban,1,Single-Window Surge
+Morning Rush (07:00-11:59),4,8,22.59013,88.37924,0.555,Canal West Road,"Narkeldanga, Ultadanga",1,Single-Window Surge
+Morning Rush (07:00-11:59),5,6,22.57207,88.36588,0.54,Amhurst Street,"Baithakkhana, Chandni Chowk East",1,Single-Window Surge
+Morning Rush (07:00-11:59),6,8,22.5371,88.3534,0.534,Lansdowne Road (Sarat Bose Road),"Bhowanipore, Ho Chi Minh Sarani",1,Single-Window Surge
+Morning Rush (07:00-11:59),7,5,22.66059,88.29013,0.64,SH15,Kolkata Urban,1,Single-Window Surge
+Morning Rush (07:00-11:59),8,6,22.61725,88.2777,0.742,NH12;NH16,Kolkata Urban,2,Recurring Rush Corridor
+Morning Rush (07:00-11:59),9,6,22.57971,88.35079,0.68,Strand Road,"Bara Bazar, Jorasanko",3,Chronic Multi-Period Bottleneck
+Morning Rush (07:00-11:59),10,10,22.47801,88.38306,0.608,Eastern Metropolitan Bypass Flyover,Baghajatin,1,Single-Window Surge
+Morning Rush (07:00-11:59),11,8,22.49524,88.36376,0.578,Raja Subodh Chandra Mullick Road,"Golf Green, Bikramgarh",2,Recurring Rush Corridor
+Morning Rush (07:00-11:59),12,4,22.54383,88.32511,0.458,Karl Marx Sarani,"Watganj, Alipore",1,Single-Window Surge
+Morning Rush (07:00-11:59),13,4,22.67263,88.27505,0.637,SH15,Kolkata Urban,1,Single-Window Surge
+Morning Rush (07:00-11:59),14,4,22.54157,88.27269,0.388,Farooque Road,"Santoshpur, Metiabruz",1,Single-Window Surge
+Morning Rush (07:00-11:59),15,4,22.56563,88.38864,0.587,Hem Chandra Naskar Road,"Narkeldanga, Tangra North",1,Single-Window Surge
+Morning Rush (07:00-11:59),16,4,22.6211,88.22022,0.725,Unnamed Secondary,Kolkata Urban,3,Chronic Multi-Period Bottleneck
+Morning Rush (07:00-11:59),17,4,22.47148,88.29714,0.633,Biren Roy Road West,Thakurpukur,1,Single-Window Surge
+Midday Flow (12:00-16:59),0,6,22.49209,88.37242,0.473,Raja Subodh Chandra Mullick Road,"Poddar Nagar, Jadavpur",2,Recurring Rush Corridor
+Evening Rush (17:00-21:59),0,5,22.47156,88.39756,0.598,Unnamed Secondary,"Baghajatin, Panchasayar",3,Chronic Multi-Period Bottleneck
+Evening Rush (17:00-21:59),1,8,22.58182,88.39513,0.626,Satin Sen Sarani,"Maniktala, Narkeldanga",1,Single-Window Surge
+Evening Rush (17:00-21:59),2,8,22.50676,88.35779,0.509,Prince Anwar Shah Road,"Rajendra Prasad Colony, Dhakuria",1,Single-Window Surge
+Evening Rush (17:00-21:59),3,4,22.66354,88.3844,0.688,Barrackpore Trunk Road,Kolkata Urban,2,Recurring Rush Corridor
+Evening Rush (17:00-21:59),4,6,22.57754,88.36291,0.457,Chittaranjan Avenue,"Central Avenue 2, Machua Bazar",1,Single-Window Surge
+Evening Rush (17:00-21:59),5,4,22.66515,88.32058,0.425,Unnamed Secondary,Kolkata Urban,3,Chronic Multi-Period Bottleneck
+Evening Rush (17:00-21:59),6,4,22.56221,88.49645,0.675,New Town Road,Kolkata Urban,1,Single-Window Surge
+Evening Rush (17:00-21:59),7,4,22.55635,88.33957,0.455,Strand Road,"Maidan, Ho Chi Minh Sarani",3,Chronic Multi-Period Bottleneck
+Evening Rush (17:00-21:59),8,4,22.43425,88.2968,0.537,Diamond Harbour Road,Daulatpur,1,Single-Window Surge
+Evening Rush (17:00-21:59),9,7,22.43993,88.3833,0.671,Boral Main Road,Kolkata Urban,1,Single-Window Surge
+Evening Rush (17:00-21:59),10,8,22.48674,88.44082,0.647,Unnamed Secondary,"Nayabad, Kantipota",3,Chronic Multi-Period Bottleneck
+Evening Rush (17:00-21:59),11,4,22.62561,88.38784,0.6,Dum Dum Road,Paikpara,1,Single-Window Surge
+Evening Rush (17:00-21:59),12,6,22.50865,88.25092,0.43,Akra Station Road,Santoshpur,1,Single-Window Surge
+Evening Rush (17:00-21:59),13,5,22.44255,88.34944,0.6,Unnamed Secondary,Kolkata Urban,3,Chronic Multi-Period Bottleneck
+Evening Rush (17:00-21:59),14,4,22.47014,88.3321,0.515,Mahatma Gandhi Road,Thakurpukur,1,Single-Window Surge
+Evening Rush (17:00-21:59),15,4,22.6173,88.21167,0.512,Unnamed Secondary,Kolkata Urban,3,Chronic Multi-Period Bottleneck
+Evening Rush (17:00-21:59),16,4,22.40528,88.25,0.625,Unnamed Secondary,Kolkata Urban,3,Chronic Multi-Period Bottleneck
+Evening Rush (17:00-21:59),17,5,22.55721,88.21022,0.64,Sankrail Station Road,Kolkata Urban,1,Single-Window Surge
+Late Night (22:00-06:59),0,6,22.54659,88.39577,0.462,Maa Flyover,"Tapuriaghat, Tangra North",1,Single-Window Surge
+Late Night (22:00-06:59),1,4,22.5586,88.33662,0.468,Strand Road,Maidan,3,Chronic Multi-Period Bottleneck
+Late Night (22:00-06:59),2,4,22.62838,88.4939,0.562,Rajarhat Road,Kolkata Urban,1,Single-Window Surge
+Late Night (22:00-06:59),3,4,22.48879,88.42588,0.537,Unnamed Secondary,Kantipota,3,Chronic Multi-Period Bottleneck
+Late Night (22:00-06:59),4,4,22.53405,88.46821,0.512,Basanti Highway,Kolkata Urban,2,Recurring Rush Corridor
+Late Night (22:00-06:59),5,5,22.42789,88.20669,0.51,Unnamed Secondary,Kolkata Urban,3,Chronic Multi-Period Bottleneck
+Late Night (22:00-06:59),6,8,22.5126,88.25784,0.534,Batanagar Flyover,Santoshpur,1,Single-Window Surge
+Late Night (22:00-06:59),7,4,22.6515,88.30149,0.7,NH12;NH16,Kolkata Urban,2,Recurring Rush Corridor

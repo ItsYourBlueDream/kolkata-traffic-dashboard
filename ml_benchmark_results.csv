@@ -1,0 +1,7 @@
+Target,Model,CV_Accuracy,CV_F1,CV_ROC_AUC
+High Congestion (Red Tier),Logistic Regression,0.6327,0.5137,0.6732
+High Congestion (Red Tier),Random Forest,0.7081,0.5797,0.7515
+High Congestion (Red Tier),Gradient Boosting,0.6889,0.4673,0.7111
+High Accident Risk (Red Tier),Logistic Regression,0.8486,0.5325,0.8564
+High Accident Risk (Red Tier),Random Forest,0.8932,0.583,0.8537
+High Accident Risk (Red Tier),Gradient Boosting,0.9018,0.5407,0.855

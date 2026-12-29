@@ -1,0 +1,6 @@
+Scenario,Green_s,Red_s,Green_Ratio,Degree_of_Saturation_X,Est_Avg_Delay_s,Delay_Reduction_Pct
+Observed Baseline,37.8,88.0,0.3,0.85,67.3,0.0
++5s Peak Green Shift,42.8,83.0,0.34,0.751,47.2,29.9
++10s Peak Green Shift,47.8,78.0,0.38,0.672,37.8,43.8
++15s Peak Green Shift,52.8,73.0,0.42,0.609,31.5,53.2
++20s Peak Green Shift,57.8,68.0,0.459,0.556,26.6,60.5

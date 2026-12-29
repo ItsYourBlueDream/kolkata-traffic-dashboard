@@ -1,0 +1,10 @@
+Subset,Algorithm,Clusters,Noise_Pct,Silhouette,Davies_Bouldin
+"All Incidents (n=3,025)","DBSCAN (eps=950m, ms=15)",21,68.8,0.3998,0.6002
+"All Incidents (n=3,025)",HDBSCAN (min_cluster=15),28,58.3,0.4795,0.5853
+"All Incidents (n=3,025)",K-Means (k=6),6,0.0,0.3763,0.7947
+"High-Congestion Red (n=1,063)","DBSCAN (eps=900m, ms=7)",26,73.7,0.6423,0.4392
+"High-Congestion Red (n=1,063)",HDBSCAN (min_cluster=7),44,32.5,0.4202,0.6738
+"High-Congestion Red (n=1,063)",K-Means (k=6),6,0.0,0.3869,0.7693
+High-Risk Red (n=357),"DBSCAN (eps=1300m, ms=6)",13,71.7,0.5663,0.5332
+High-Risk Red (n=357),HDBSCAN (min_cluster=6),19,44.5,0.4546,0.5448
+High-Risk Red (n=357),K-Means (k=6),6,0.0,0.3834,0.7801
