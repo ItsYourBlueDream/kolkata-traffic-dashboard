@@ -128,23 +128,63 @@ cluster_col = "dbscan_congestion_red" if is_congestion_view else "dbscan_risk_re
 basemap_choice = st.sidebar.selectbox(
     "Map Basemap Style",
     [
-        "CartoDB Positron (Clean Light)",
         "OpenStreetMap (Street Detail)",
-        "CartoDB Dark Matter (High Contrast)",
+        "Esri Clean Light Gray (GIS)",
+        "Esri High-Contrast Dark Gray",
+        "Esri Satellite Imagery",
     ],
     index=0,
 )
-TILE_MAP = {
-    "CartoDB Positron (Clean Light)": "CartoDB positron",
-    "OpenStreetMap (Street Detail)": "OpenStreetMap",
-    "CartoDB Dark Matter (High Contrast)": "CartoDB dark_matter",
-}
-selected_tiles = TILE_MAP[basemap_choice]
 pydeck_style = (
-    "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json"
-    if "Dark" in basemap_choice
-    else "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json"
+    "https://tiles.openfreemap.org/styles/liberty"
+    if basemap_choice in ("OpenStreetMap (Street Detail)", "Esri Satellite Imagery")
+    else "https://tiles.openfreemap.org/styles/positron"
 )
+
+def make_basemap(location, zoom_start):
+    if basemap_choice == "OpenStreetMap (Street Detail)":
+        return folium.Map(location=location, zoom_start=zoom_start, tiles="OpenStreetMap")
+    if basemap_choice == "Esri Clean Light Gray (GIS)":
+        fmap = folium.Map(
+            location=location,
+            zoom_start=zoom_start,
+            tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+            attr="Tiles &copy; Esri — Esri, DeLorme, NAVTEQ",
+        )
+        folium.TileLayer(
+            tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+            attr="Tiles &copy; Esri",
+            overlay=True,
+            control=False,
+        ).add_to(fmap)
+        return fmap
+    if basemap_choice == "Esri High-Contrast Dark Gray":
+        fmap = folium.Map(
+            location=location,
+            zoom_start=zoom_start,
+            tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+            attr="Tiles &copy; Esri — Esri, HERE, Garmin",
+        )
+        folium.TileLayer(
+            tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+            attr="Tiles &copy; Esri",
+            overlay=True,
+            control=False,
+        ).add_to(fmap)
+        return fmap
+    fmap = folium.Map(
+        location=location,
+        zoom_start=zoom_start,
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+        attr="Tiles &copy; Esri — Maxar, Earthstar Geographics",
+    )
+    folium.TileLayer(
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
+        attr="Tiles &copy; Esri",
+        overlay=True,
+        control=False,
+    ).add_to(fmap)
+    return fmap
 
 named_areas = (
     df.loc[df["area"] != "Kolkata (General)", "area"]
@@ -373,7 +413,7 @@ with tab1:
             map_center = [22.555, 88.360]
             zoom_start = 11
 
-        m = folium.Map(location=map_center, zoom_start=zoom_start, tiles=selected_tiles)
+        m = make_basemap(location=map_center, zoom_start=zoom_start)
         if show_arterials:
             add_arterials_layer(m)
         if show_heatmap:
@@ -430,7 +470,7 @@ with tab1:
         st_folium(m, use_container_width=True, height=540, returned_objects=[], key="main_2d_map")
         st.caption(
             "DBSCAN circle risk key: Green (< 0.40), Amber (0.40–0.55), Red (>= 0.55). "
-            "Switch basemaps in the sidebar (CartoDB Positron / Dark Matter / OSM) for crisp road contrast."
+            "Switch basemaps in the sidebar (OpenStreetMap / Esri Light Gray / Dark Gray / Satellite) for crisp road contrast."
         )
 
     elif map_mode == "3D Extruded Hotspot & Density Map":
@@ -500,7 +540,7 @@ with tab1:
             deck = pdk.Deck(
                 layers=[layer],
                 initial_view_state=view_state,
-                map_provider="carto",
+                map_provider=None,
                 map_style=pydeck_style,
                 tooltip=tooltip,
             )
@@ -522,13 +562,13 @@ with tab1:
         if cmp_type.startswith("DBSCAN"):
             with c_left:
                 st.markdown("**Left: DBSCAN Hotspots (Corridor-Shaped, Noise Filtered)**")
-                m_l = folium.Map(location=[22.555, 88.360], zoom_start=11, tiles=selected_tiles)
+                m_l = make_basemap(location=[22.555, 88.360], zoom_start=11)
                 add_arterials_layer(m_l)
                 add_dbscan_markers(m_l, filtered, cluster_col, include_snap=True)
                 st_folium(m_l, use_container_width=True, height=460, returned_objects=[], key="cmp_dbscan")
             with c_right:
                 st.markdown("**Right: K-Means (k=6 Forced Circular Partitions, 0% Noise)**")
-                m_r = folium.Map(location=[22.555, 88.360], zoom_start=11, tiles=selected_tiles)
+                m_r = make_basemap(location=[22.555, 88.360], zoom_start=11)
                 palette = ["#2563eb", "#16a34a", "#f59e0b", "#dc2626", "#7c3aed", "#0891b2"]
                 sample_km = filtered.sample(min(700, len(filtered)), random_state=42)
                 for _, pt in sample_km.iterrows():
@@ -553,14 +593,14 @@ with tab1:
             off_df = filtered[filtered["is_peak_hour"] == 0]
             with c_left:
                 st.markdown(f"**Left: Peak Hours ({len(peak_df):,} records | Red: {(peak_df[tier_col]=='Red').mean()*100 if len(peak_df) else 0:.1f}%)**")
-                m_p = folium.Map(location=[22.555, 88.360], zoom_start=11, tiles=selected_tiles)
+                m_p = make_basemap(location=[22.555, 88.360], zoom_start=11)
                 if not peak_df.empty:
                     HeatMap(peak_df[["latitude", "longitude"]].dropna().values.tolist(), radius=16, blur=20, min_opacity=0.35).add_to(m_p)
                     add_dbscan_markers(m_p, peak_df, cluster_col, include_snap=True)
                 st_folium(m_p, use_container_width=True, height=460, returned_objects=[], key="cmp_peak")
             with c_right:
                 st.markdown(f"**Right: Off-Peak Hours ({len(off_df):,} records | Red: {(off_df[tier_col]=='Red').mean()*100 if len(off_df) else 0:.1f}%)**")
-                m_o = folium.Map(location=[22.555, 88.360], zoom_start=11, tiles=selected_tiles)
+                m_o = make_basemap(location=[22.555, 88.360], zoom_start=11)
                 if not off_df.empty:
                     HeatMap(off_df[["latitude", "longitude"]].dropna().values.tolist(), radius=16, blur=20, min_opacity=0.35).add_to(m_o)
                     add_dbscan_markers(m_o, off_df, cluster_col, include_snap=True)
@@ -968,7 +1008,7 @@ with tab5:
             )
             tr_sub = gps_tracks_df[gps_tracks_df["ds_id"] == int(ds_select.split()[-1])] if ds_select.startswith("Pair ds ") else gps_tracks_df
 
-            wm_map = folium.Map(location=[22.5718, 88.4266], zoom_start=14, tiles=selected_tiles)
+            wm_map = make_basemap(location=[22.5718, 88.4266], zoom_start=14)
             folium.Marker(
                 location=[22.5718, 88.4266],
                 popup="Webel More Intersection (Salt Lake Sector V)",
