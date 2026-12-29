@@ -1,0 +1,27 @@
+priority_rank,cluster_id,priority_tier,priority_score,snapped_road,highway_class,areas,incidents,peak_pct,avg_risk,snap_dist_m,arterials_within_500m,orig_lat,orig_lon,snapped_lat,snapped_lon,recommended_intervention
+1,2,Tier 1: Critical,69.6,Zakaria Street,secondary,"Baithakkhana, Chandni Chowk East",25,68.0,0.54,73.4,41,22.57774,88.35898,22.57708,88.35888,Adaptive peak signal retiming & junction turn restriction
+2,18,Tier 1: Critical,65.3,Unnamed Secondary,secondary,"Nayabad, Kantipota",11,63.6,0.693,91.1,1,22.4851,88.44289,22.48563,88.44221,Peak-hour traffic police deployment & reversible lane pilot
+3,12,Tier 1: Critical,65.0,CIT Road,primary,Maniktala,7,100.0,0.696,189.9,22,22.58261,88.39318,22.583,88.39138,Adaptive peak signal retiming & junction turn restriction
+4,6,Tier 1: Critical,62.4,Prince Anwar Shah Road,secondary,"Rajendra Prasad Colony, Dhakuria",26,50.0,0.532,497.1,1,22.4978,88.36397,22.50227,88.36345,Dedicated bus-bay clearance & bottleneck queue management
+5,15,Tier 2: Peak Control,52.7,Eastern Metropolitan Bypass,primary,Baghajatin,15,53.3,0.581,289.0,7,22.48469,88.38938,22.48342,88.39183,"Speed calming, reflective lane markings & night enforcement"
+6,7,Tier 2: Peak Control,51.4,Sarat Bose Road,secondary,"Bhowanipore, Ballygunge",10,100.0,0.555,122.9,19,22.53569,88.3552,22.53613,88.3541,Adaptive peak signal retiming & junction turn restriction
+7,14,Tier 2: Peak Control,48.1,NH19,motorway,Kolkata Urban,14,50.0,0.629,1161.8,0,22.65626,88.29512,22.6582,88.30624,"Speed calming, reflective lane markings & night enforcement"
+8,19,Tier 2: Peak Control,46.3,SH15,primary,Kolkata Urban,7,42.9,0.664,470.9,1,22.6739,88.27533,22.67383,88.27991,"Speed calming, reflective lane markings & night enforcement"
+9,21,Tier 2: Peak Control,46.3,Raja Dinendra Street,secondary,"Narkeldanga, Circular Canal",8,50.0,0.609,26.9,36,22.58648,88.37665,22.58648,88.37691,Periodic speed audit & pedestrian crossing visibility upgrade
+10,16,Tier 2: Peak Control,43.4,New Town Road,primary,Kolkata Urban,7,71.4,0.579,159.1,8,22.56027,88.49485,22.55899,88.49415,Peak-hour traffic police deployment & reversible lane pilot
+11,3,Tier 2: Peak Control,42.3,Mahatma Gandhi Road,secondary,"Thakurpukur, Moore Avenue",12,41.7,0.598,798.8,0,22.4748,88.33146,22.47621,88.33907,Periodic speed audit & pedestrian crossing visibility upgrade
+12,0,Tier 3: Monitor,38.2,Basanti Highway,primary,East Kolkata Wetlands,16,56.2,0.536,1329.8,0,22.53837,88.4465,22.52639,88.44555,Peak-hour traffic police deployment & reversible lane pilot
+13,8,Tier 3: Monitor,37.9,Unnamed Secondary,secondary,"Ranabhutia, Kantipota",8,37.5,0.635,972.0,0,22.48736,88.42527,22.48292,88.43341,Periodic speed audit & pedestrian crossing visibility upgrade
+14,24,Tier 3: Monitor,37.3,Narkeldanga Main Road,secondary,Narkeldanga,6,66.7,0.557,189.8,17,22.57111,88.3869,22.57276,88.38744,Adaptive peak signal retiming & junction turn restriction
+15,5,Tier 3: Monitor,36.6,Saraswati River,secondary,Kolkata Urban,9,33.3,0.606,790.2,0,22.61701,88.21542,22.61822,88.22299,Periodic speed audit & pedestrian crossing visibility upgrade
+16,22,Tier 3: Monitor,35.9,Boral Main Road,secondary,Kolkata Urban,7,42.9,0.557,32.3,1,22.44167,88.37473,22.44168,88.37442,Periodic speed audit & pedestrian crossing visibility upgrade
+17,11,Tier 3: Monitor,35.6,Strand Road,secondary,"Esplanade, Maidan",12,58.3,0.506,533.6,0,22.55779,88.33902,22.56172,88.33603,Peak-hour traffic police deployment & reversible lane pilot
+18,23,Tier 3: Monitor,34.8,Saraswati River,secondary,Kolkata Urban,8,50.0,0.525,18.8,3,22.59841,88.24491,22.59844,88.24473,Periodic speed audit & pedestrian crossing visibility upgrade
+19,13,Tier 3: Monitor,34.6,Unnamed Secondary,secondary,"Baghajatin, Panchasayar",7,57.1,0.564,537.0,0,22.47139,88.39641,22.46657,88.39699,Peak-hour traffic police deployment & reversible lane pilot
+20,1,Tier 3: Monitor,33.0,Unnamed Primary,primary,Kolkata Urban,8,37.5,0.6,972.9,0,22.57226,88.44691,22.58103,88.44632,"Speed calming, reflective lane markings & night enforcement"
+21,20,Tier 3: Monitor,28.9,Batanagar Flyover,secondary,Santoshpur,15,20.0,0.48,592.0,0,22.51234,88.25509,22.50716,88.25652,Dedicated bus-bay clearance & bottleneck queue management
+22,17,Tier 3: Monitor,25.3,Satyen Bose Road,secondary,Kolkata Urban,7,14.3,0.629,1897.0,0,22.54339,88.22854,22.56051,88.22775,Periodic speed audit & pedestrian crossing visibility upgrade
+23,9,Tier 3: Monitor,24.7,Anandapur High Road,secondary,Kasbah North,9,55.6,0.488,789.1,0,22.52066,88.40751,22.51576,88.41308,Peak-hour traffic police deployment & reversible lane pilot
+24,4,Tier 3: Monitor,21.6,Barrackpore Trunk Road,primary,Cossipore,11,45.5,0.493,1310.2,0,22.62687,88.36591,22.62751,88.37863,Periodic speed audit & pedestrian crossing visibility upgrade
+25,10,Tier 3: Monitor,19.3,Eastern Metropolitan Bypass,primary,"Tapuriaghat, Tangra North",8,12.5,0.485,259.0,10,22.5482,88.39728,22.54729,88.3996,Periodic speed audit & pedestrian crossing visibility upgrade
+26,25,Tier 3: Monitor,5.0,Unnamed Secondary,secondary,Thakurpukur,7,0.0,0.48,1181.1,0,22.46524,88.2917,22.45637,88.29808,Periodic speed audit & pedestrian crossing visibility upgrade
