@@ -15,7 +15,7 @@ from sklearn.impute import SimpleImputer
 from sklearn.ensemble import RandomForestClassifier
 
 st.set_page_config(
-    page_title="Kolkata Urban Traffic Intelligence — GATv2-DEC Dashboard (v4)",
+    page_title="Kolkata Urban Traffic Intelligence — GATv2-DEC Dashboard (v4.1)",
     page_icon="🚦",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -35,7 +35,7 @@ st.markdown(
         margin-bottom: 1rem;
     }
     .hero-title {
-        font-size: 1.68rem;
+        font-size: 1.66rem;
         font-weight: 700;
         margin: 0 0 0.2rem 0;
         line-height: 1.25;
@@ -88,14 +88,20 @@ def load_optional_geojson(path):
         return json.load(f)
 
 df = load_main_data()
-# Day 5 Deep Learning Artifacts (GATv2-DEC)
+
+# Day 5 & Day 5.1 Deep Learning Artifacts (GATv2-DEC + Ablation + Ripple Engine)
 gat_geojson = load_optional_geojson("kolkata_gat_road_predictions.geojson")
+gnn_imp_ablation_df = load_optional_csv("gnn_imputation_ablation.csv")
 gat_imp_bench_df = load_optional_csv("gat_imputation_benchmark.csv")
 gat_unrec_df = load_optional_csv("kolkata_gat_inferred_unrecorded.csv")
 gat_graph_bench_df = load_optional_csv("gat_dec_vs_baselines_graph.csv")
+gat_dec_ablation_df = load_optional_csv("gat_dec_component_ablation.csv")
+gat_k_sweep_df = load_optional_csv("gat_dec_k_sensitivity.csv")
 gat_regimes_df = load_optional_csv("gat_dec_regime_summary.csv")
 gat_spill_df = load_optional_csv("gat_spillover_edges.csv")
 gat_emb_df = load_optional_csv("gat_latent_embeddings.csv")
+rip_sum_df = load_optional_csv("gat_cascading_ripple_summary.csv")
+rip_det_df = load_optional_csv("gat_cascading_ripple_details.csv")
 hac_point_bench_df = load_optional_csv("hac_vs_classical_point_benchmark.csv")
 
 # Day 3 & Day 4 Artifacts
@@ -289,15 +295,15 @@ if selected_roads:
     filtered = filtered[filtered["road_type"].isin(selected_roads)]
 
 # ---------------------------------------------------------------------
-# HERO BANNER & KPI STRIP
+# HERO BANNER & CLEAN KPI STRIP (ZERO TRUNCATION)
 # ---------------------------------------------------------------------
 st.markdown(
     """
     <div class="hero-banner">
         <div class="hero-title">Kolkata Urban Traffic Intelligence — Road-Graph Deep Learning (GATv2-DEC)</div>
         <p class="hero-sub">
-            Topology-Aware Graph Attention Clustering (GATv2-DEC) · Semi-Supervised Zero-Incident Stress Imputation ·
-            Attention Spillover Mapping · Classical Baseline Audit (incl. HAC) · ML Risk Simulator & Webel More Optimizer (v4)
+            Topology-Aware Graph Attention Clustering (GATv2-DEC) · GNN Architecture Ablation (GCN / GraphSAGE / GATv2) ·
+            Counterfactual Cascading Ripple Simulator · Semi-Supervised Imputation · Classical Audit (incl. HAC) (v4.1)
         </p>
     </div>
     """,
@@ -311,9 +317,9 @@ avg_risk = filtered["risk_score"].mean() if n_filt else 0.0
 base_red = (df[tier_col] == "Red").mean() * 100
 base_risk = df["risk_score"].mean()
 
-k1.metric("Road Graph (Nodes / Edges)", "3,379 / 27.6k", "OSM Arterial Network")
+k1.metric("Kolkata Road Graph", "3,379 nodes", "27,596 road edges")
 k2.metric("GATv2-DEC Modularity", "0.6447", "+30.3% vs HAC-Ward")
-k3.metric("GATv2 Imputation R²", "0.7423", "+0.454 vs Tabular MLP")
+k3.metric("GATv2 Imputation R²", "0.7423", "+0.107 vs GCN")
 k4.metric("Filtered Incidents", f"{n_filt:,}", f"Red: {red_share:.1f}% ({red_share - base_red:+.1f} pp)", delta_color="inverse")
 k5.metric("Avg Risk Score", f"{avg_risk:.3f}", f"{avg_risk - base_risk:+.3f} vs city", delta_color="inverse")
 
@@ -366,7 +372,7 @@ def add_dbscan_markers(fmap, data_df, c_col):
         ).add_to(fmap)
 
 # ---------------------------------------------------------------------
-# SIX CONCISE TABS (ZERO CLIPPING — FULL DAY 3 + DAY 4 + DAY 5 SUITE)
+# SIX CONCISE TABS (FULL DAY 3 + DAY 4 + DAY 5.1 SUITE)
 # ---------------------------------------------------------------------
 tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
     "GATv2-DEC Deep Learning",
@@ -378,15 +384,16 @@ tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
 ])
 
 # =====================================================================
-# TAB 1: DAY 5 DEEP LEARNING CENTERPIECE (GATv2-DEC ON KOLKATA GRAPH)
+# TAB 1: DAY 5 DEEP LEARNING CENTERPIECE (GATv2-DEC + ABLATION + RIPPLE)
 # =====================================================================
 with tab1:
     dl_view = st.radio(
         "Deep Learning Road-Graph Module",
         [
-            "GATv2-DEC Regimes & Spillover Map",
-            "Zero-Incident Hidden-Risk Imputation (723 Roads)",
-            "5-Way Graph Benchmark & Latent Space",
+            "GATv2-DEC Regimes & Spillover",
+            "What-If Cascading Ripple Simulator",
+            "Zero-Incident Imputation & GNN Ablation",
+            "Benchmarks, Component Ablation & K-Audit",
         ],
         horizontal=True,
     )
@@ -402,7 +409,8 @@ with tab1:
 
     if gat_geojson is None:
         st.warning("Upload Day 5 Deep Learning files (`kolkata_gat_road_predictions.geojson` and GAT CSVs) to view this tab.")
-    elif dl_view == "GATv2-DEC Regimes & Spillover Map":
+
+    elif dl_view == "GATv2-DEC Regimes & Spillover":
         st.subheader("Topology-Aware Road-Graph Clustering (GATv2-DEC) & Attention Spillover")
         c_dl1, c_dl2 = st.columns([2.2, 1])
         all_regimes = list(REGIME_COLORS.keys())
@@ -442,21 +450,16 @@ with tab1:
                 folium.PolyLine(
                     locations=[[sp["src_lat"], sp["src_lon"]], [sp["dst_lat"], sp["dst_lon"]]],
                     color="#0f172a" if "Dark" not in basemap_choice else "#f8fafc",
-                    weight=4.5,
-                    opacity=0.9,
+                    weight=4.5, opacity=0.9,
                     popup=folium.Popup(sp_html, max_width=300),
                 ).add_to(m_dl)
                 folium.CircleMarker(
                     location=[sp["dst_lat"], sp["dst_lon"]],
-                    radius=5.5,
-                    color="#0f172a",
-                    fill=True,
-                    fill_color="#f43f5e",
-                    fill_opacity=0.95,
+                    radius=5.5, color="#0f172a", fill=True, fill_color="#f43f5e", fill_opacity=0.95,
                     popup=folium.Popup(sp_html, max_width=300),
                 ).add_to(m_dl)
 
-        st_folium(m_dl, use_container_width=True, height=530, returned_objects=[], key="gat_regimes_map")
+        st_folium(m_dl, use_container_width=True, height=530, returned_objects=[], key="gat_regimes_map_v41")
         st.caption(
             "Regime colors: Crimson = Regime 1 Critical Spine, Orange = Regime 2 High-Stress Core, Purple = Regime 3 Peak Connectors, "
             "Amber = Regime 4 Urban Feeders, Blue = Regime 5 Semi-Peripheral, Green = Regime 6 Outer Network. Rose dots mark top GATv2 spillover junctions."
@@ -466,15 +469,11 @@ with tab1:
             st.markdown("#### Learned GATv2-DEC Kolkata Traffic Regimes (6 Topology-Connected Clusters)")
             st.dataframe(
                 gat_regimes_df[["gat_regime", "segments", "mean_stress", "mean_risk", "mean_degree", "top_roads"]].rename(columns={
-                    "gat_regime": "GATv2-DEC Traffic Regime",
-                    "segments": "Road Segments",
-                    "mean_stress": "Mean Stress (0–100)",
-                    "mean_risk": "Mean Risk",
-                    "mean_degree": "Avg Junction Degree",
-                    "top_roads": "Representative Kolkata Corridors",
+                    "gat_regime": "GATv2-DEC Traffic Regime", "segments": "Road Segments",
+                    "mean_stress": "Mean Stress (0–100)", "mean_risk": "Mean Risk",
+                    "mean_degree": "Avg Junction Degree", "top_roads": "Representative Kolkata Corridors",
                 }),
-                use_container_width=True,
-                hide_index=True,
+                use_container_width=True, hide_index=True,
             )
 
         if gat_spill_df is not None:
@@ -483,22 +482,127 @@ with tab1:
                 gat_spill_df.head(15)[[
                     "source_road", "target_road", "attention_weight", "source_stress", "target_stress", "spillover_index"
                 ]].rename(columns={
-                    "source_road": "Upstream Source Corridor",
-                    "target_road": "Downstream Target Corridor",
-                    "attention_weight": "GATv2 Attention (α)",
-                    "source_stress": "Source Stress",
-                    "target_stress": "Target Stress",
-                    "spillover_index": "Spillover Index (α × Stress)",
+                    "source_road": "Upstream Source Corridor", "target_road": "Downstream Target Corridor",
+                    "attention_weight": "GATv2 Attention (α)", "source_stress": "Source Stress",
+                    "target_stress": "Target Stress", "spillover_index": "Spillover Index (α × Stress)",
                 }),
-                use_container_width=True,
-                hide_index=True,
+                use_container_width=True, hide_index=True,
             )
 
-    elif dl_view == "Zero-Incident Hidden-Risk Imputation (723 Roads)":
+    elif dl_view == "What-If Cascading Ripple Simulator":
+        st.subheader("Counterfactual GATv2 Cascading Network Ripple Simulator (1-Hop & 2-Hop Policy Impact)")
+        if rip_sum_df is None or rip_det_df is None:
+            st.info("Upload `gat_cascading_ripple_summary.csv` and `gat_cascading_ripple_details.csv` to enable this simulator.")
+        else:
+            st.caption(
+                "Perturbs a target Kolkata arterial corridor by ±25 stress points (simulating either a monsoon/festival surge shock "
+                "or targeted signal/decongestion relief) and propagates the cascading ripple across 1-hop and 2-hop neighboring roads via trained GATv2 attention."
+            )
+            rc1, rc2 = st.columns([1.4, 1])
+            corr_list = rip_sum_df["Target_Corridor"].unique().tolist()
+            default_idx = corr_list.index("Mahatma Gandhi Road") if "Mahatma Gandhi Road" in corr_list else 0
+            sim_corr = rc1.selectbox("Select Target Kolkata Corridor", corr_list, index=default_idx)
+            sim_scen = rc2.radio(
+                "Counterfactual Perturbation",
+                ["Intervention Relief (-25 Stress)", "Surge Shock (+25 Stress)"],
+                horizontal=True,
+            )
+            is_relief = sim_scen.startswith("Intervention")
+
+            row_s = rip_sum_df[(rip_sum_df["Target_Corridor"] == sim_corr) & (rip_sum_df["Scenario"] == sim_scen)].iloc[0]
+            det_sub = rip_det_df[(rip_det_df["target_corridor"] == sim_corr) & (rip_det_df["scenario"] == sim_scen)].copy()
+
+            rk1, rk2, rk3, rk4 = st.columns(4)
+            rk1.metric("Impacted Neighbor Segments", f"{int(row_s['Impacted_Neighbor_Segs'])}", f"from {int(row_s['Source_Segments'])} target segs")
+            rk2.metric("Mean 1-Hop Stress Delta", f"{row_s['Mean_1Hop_Delta']:+.2f} pts", "Direct junction neighbors")
+            rk3.metric("Mean 2-Hop Stress Delta", f"{row_s['Mean_2Hop_Delta']:+.2f} pts", "Secondary spillover links")
+            rk4.metric("Peak Single-Link Ripple", f"{row_s['Max_Neighbor_Delta']:+.2f} pts", "Strongest affected road")
+
+            # Build interactive counterfactual map centered on target corridor & impacted neighbors
+            if not det_sub.empty:
+                m_center = [float(det_sub["lat"].mean()), float(det_sub["lon"].mean())]
+                m_zoom = 13
+            else:
+                m_center, m_zoom = [22.565, 88.365], 12
+
+            m_rip = make_basemap(m_center, m_zoom)
+
+            # Highlight Target Corridor in bold Indigo
+            target_feats = [ft for ft in gat_geojson["features"] if ft["properties"].get("road_name") == sim_corr]
+            if target_feats:
+                folium.GeoJson(
+                    {"type": "FeatureCollection", "features": target_feats},
+                    name=f"Target Corridor: {sim_corr}",
+                    style_function=lambda feat: {"color": "#4f46e5", "weight": 5.5, "opacity": 0.95},
+                    tooltip=f"TARGET INTERVENTION CORRIDOR: {sim_corr}",
+                ).add_to(m_rip)
+
+            # Plot impacted downstream neighbor links
+            for _, nr in det_sub.iterrows():
+                d_val = float(nr["delta_stress"])
+                if is_relief:
+                    c_dot = "#059669" if d_val <= -10 else ("#10b981" if d_val <= -5 else "#34d399")
+                else:
+                    c_dot = "#b91c1c" if d_val >= 10 else ("#ea580c" if d_val >= 5 else "#f59e0b")
+                pop_html = (
+                    f"<div style='font-family:sans-serif;font-size:13px;min-width:225px;'>"
+                    f"<b>Cascading Impact ({int(nr['hop_distance'])}-Hop Neighbor)</b><br>"
+                    f"<b>Affected Road:</b> {nr['affected_road']} ({nr['highway_class']})<br>"
+                    f"<b>Baseline Stress:</b> {nr['base_stress']:.1f}<br>"
+                    f"<b>Post-Scenario Stress:</b> {nr['new_stress']:.1f}<br>"
+                    f"<b>GATv2 Stress Delta:</b> <b>{d_val:+.2f} pts</b>"
+                    f"</div>"
+                )
+                folium.CircleMarker(
+                    location=[float(nr["lat"]), float(nr["lon"])],
+                    radius=float(np.clip(6 + abs(d_val) * 0.55, 6, 17)),
+                    color="#0f172a", weight=1.5, fill=True, fill_color=c_dot, fill_opacity=0.85,
+                    popup=folium.Popup(pop_html, max_width=290),
+                ).add_to(m_rip)
+
+            st_folium(m_rip, use_container_width=True, height=490, returned_objects=[], key="gat_ripple_map_v41")
+            st.caption(
+                f"Indigo lines = Target Corridor ({sim_corr}). Colored circles = top downstream 1-hop & 2-hop affected road segments "
+                f"(size proportional to |Δ Stress|; Green = congestion relief, Red/Orange = congestion surge)."
+            )
+
+            # Cross-corridor ROI multiplier chart
+            scen_all = rip_sum_df[rip_sum_df["Scenario"] == sim_scen].sort_values("Impacted_Neighbor_Segs", ascending=True)
+            rc_ch1, rc_ch2 = st.columns(2)
+            with rc_ch1:
+                fig_reach = px.bar(
+                    scen_all, x="Impacted_Neighbor_Segs", y="Target_Corridor", orientation="h",
+                    color="Mean_1Hop_Delta",
+                    color_continuous_scale="Tealgrn_r" if is_relief else "YlOrRd",
+                    labels={"Impacted_Neighbor_Segs": "Neighboring Segments Impacted", "Target_Corridor": ""},
+                    title=f"Network-Wide Ripple Reach Across Top 12 Corridors ({sim_scen})",
+                )
+                st.plotly_chart(fig_reach, use_container_width=True)
+            with rc_ch2:
+                fig_1h = px.bar(
+                    scen_all.sort_values("Mean_1Hop_Delta", ascending=is_relief),
+                    x="Mean_1Hop_Delta", y="Target_Corridor", orientation="h",
+                    color_discrete_sequence=["#059669" if is_relief else "#dc2626"],
+                    labels={"Mean_1Hop_Delta": "Mean 1-Hop Stress Change (pts)", "Target_Corridor": ""},
+                    title="Mean Direct 1-Hop Spillover Intensity by Corridor",
+                )
+                st.plotly_chart(fig_1h, use_container_width=True)
+
+            st.markdown(f"#### Top Downstream Roads Affected by {sim_corr} ({sim_scen})")
+            st.dataframe(
+                det_sub[["affected_road", "highway_class", "hop_distance", "base_stress", "new_stress", "delta_stress"]].rename(columns={
+                    "affected_road": "Affected Neighbor Road", "highway_class": "OSM Class",
+                    "hop_distance": "Graph Hops", "base_stress": "Baseline Stress",
+                    "new_stress": "Simulated Stress", "delta_stress": "GATv2 Stress Delta",
+                }),
+                use_container_width=True, hide_index=True,
+            )
+
+    elif dl_view == "Zero-Incident Imputation & GNN Ablation":
         st.subheader("Semi-Supervised GATv2 Stress Imputation on Kolkata's 723 Zero-Incident Roads")
         st.caption(
-            "Classical clustering leaves 723 arterial segments blank because no historical accident fell within 450 m. "
-            "Masked semi-supervised GATv2 propagates stress across connected junctions (5-fold CV R² = 0.7423 vs. 0.2888 for a non-graph MLP)."
+            "6-model 5-fold CV ablation proves uniform graph convolutions (GCN 0.6356 R², GraphSAGE 0.6537 R²) over-smooth across unequal "
+            "Kolkata junctions, whereas dynamic multi-head GATv2 reaches 0.7423 R² and 10.03 RMSE—beating every GNN and non-graph baseline."
         )
 
         if gat_unrec_df is not None:
@@ -506,10 +610,9 @@ with tab1:
             i1.metric("Zero-Incident Roads Inferred", f"{len(gat_unrec_df):,}", "100% network coverage")
             i2.metric("Hidden Critical Stress", f"{int((gat_unrec_df['gat_inferred_tier'] == 'Critical Stress').sum())}", "Satin Sen Sarani, Duttabad Rd", delta_color="inverse")
             i3.metric("Hidden High Stress", f"{int((gat_unrec_df['gat_inferred_tier'] == 'High Stress').sum())}", "Rash Behari Conn., EM Bypass", delta_color="inverse")
-            i4.metric("GATv2 5-Fold CV RMSE", "10.03", "Best across all 4 models")
+            i4.metric("GATv2 5-Fold CV R² / RMSE", "0.7423 / 10.03", "Beats GCN (+0.107) & RF")
 
         m_imp = make_basemap([22.560, 88.365], 11)
-        # Muted recorded roads in background for network context
         rec_feats = [ft for ft in gat_geojson["features"] if not ft["properties"].get("was_unrecorded")]
         unrec_feats = [ft for ft in gat_geojson["features"] if ft["properties"].get("was_unrecorded")]
 
@@ -541,88 +644,116 @@ with tab1:
                 ),
             ).add_to(m_imp)
 
-        st_folium(m_imp, use_container_width=True, height=500, returned_objects=[], key="gat_imputation_map")
-        st.caption(
-            "Highlighted colored roads had ZERO historical incident records; gray lines show recorded roads for context. "
-            "GATv2 flags Satin Sen Sarani, Duttabad Road, Rash Behari Avenue Connector, and unrecorded EM Bypass links as hidden high-stress gaps."
-        )
+        st_folium(m_imp, use_container_width=True, height=490, returned_objects=[], key="gat_imputation_map_v41")
 
-        if gat_imp_bench_df is not None:
-            st.markdown("#### 5-Fold Cross-Validation Imputation Benchmark (Zero Data Leakage)")
+        active_imp_df = gnn_imp_ablation_df if gnn_imp_ablation_df is not None else gat_imp_bench_df
+        if active_imp_df is not None:
+            st.markdown("#### Full 6-Model GNN & Tabular Stress Imputation Ablation (5-Fold CV, Zero Leakage)")
             ib1, ib2 = st.columns(2)
             with ib1:
                 fig_r2 = px.bar(
-                    gat_imp_bench_df, x="Model", y="CV_R2", color="Model",
+                    active_imp_df.sort_values("CV_R2", ascending=True),
+                    x="CV_R2", y="Model", orientation="h",
+                    color="Category" if "Category" in active_imp_df.columns else "Model",
                     title="Imputation Explained Variance R² (Higher is Better)",
                 )
-                fig_r2.update_layout(showlegend=False, xaxis_title="")
+                fig_r2.update_layout(yaxis_title="")
                 st.plotly_chart(fig_r2, use_container_width=True)
             with ib2:
                 fig_rmse = px.bar(
-                    gat_imp_bench_df, x="Model", y="CV_RMSE_Stress", color="Model",
+                    active_imp_df.sort_values("CV_RMSE_Stress", ascending=False),
+                    x="CV_RMSE_Stress", y="Model", orientation="h",
+                    color="Category" if "Category" in active_imp_df.columns else "Model",
                     title="Imputation RMSE on Held-Out Road Stress (Lower is Better)",
                 )
-                fig_rmse.update_layout(showlegend=False, xaxis_title="")
+                fig_rmse.update_layout(yaxis_title="")
                 st.plotly_chart(fig_rmse, use_container_width=True)
-            st.dataframe(gat_imp_bench_df, use_container_width=True, hide_index=True)
+            st.dataframe(active_imp_df, use_container_width=True, hide_index=True)
 
         if gat_unrec_df is not None:
             st.markdown("#### Top Hidden-Risk Zero-Incident Kolkata Roads Discovered by GATv2")
             named_unrec = gat_unrec_df[~gat_unrec_df["road_name"].str.startswith("Unnamed")].drop_duplicates(subset=["road_name"])
             st.dataframe(
-                named_unrec.head(20)[["road_name", "highway_class", "gat_predicted_stress", "gat_inferred_tier", "degree"]].rename(columns={
-                    "road_name": "Unrecorded Arterial Road",
-                    "highway_class": "OSM Class",
+                named_unrec.head(15)[["road_name", "highway_class", "gat_predicted_stress", "gat_inferred_tier", "degree"]].rename(columns={
+                    "road_name": "Unrecorded Arterial Road", "highway_class": "OSM Class",
                     "gat_predicted_stress": "GATv2 Predicted Stress (0–100)",
-                    "gat_inferred_tier": "Inferred Tier",
-                    "degree": "Connected Graph Degree",
+                    "gat_inferred_tier": "Inferred Tier", "degree": "Connected Graph Degree",
                 }),
-                use_container_width=True,
-                hide_index=True,
+                use_container_width=True, hide_index=True,
             )
 
     else:
-        st.subheader("5-Way Road-Graph Benchmark (GATv2-DEC vs. Classical Baselines) & Latent Space")
+        st.subheader("1. 5-Way Road-Graph Benchmark (GATv2-DEC vs. Classical Baselines incl. HAC)")
         if gat_graph_bench_df is not None:
-            st.caption(
-                "Evaluated across all 3,379 connected Kolkata OSM arterial segments. GATv2-DEC achieves the highest Graph Modularity "
-                "(0.6447 vs. 0.4949 HAC-Ward) and Road Edge Continuity (85.3% vs. 78.7% HAC-Ward and 68.7% DBSCAN), proving genuine topological coherence."
-            )
             st.dataframe(
                 gat_graph_bench_df.rename(columns={
-                    "Noise_Pct": "Noise (%)",
-                    "Davies_Bouldin": "Davies-Bouldin",
-                    "Graph_Modularity": "Graph Modularity",
-                    "Road_Edge_Continuity_Pct": "Edge Continuity (%)",
+                    "Noise_Pct": "Noise (%)", "Davies_Bouldin": "Davies-Bouldin",
+                    "Graph_Modularity": "Graph Modularity", "Road_Edge_Continuity_Pct": "Edge Continuity (%)",
                     "Stress_Regime_R2": "Stress Regime R²",
                 }),
-                use_container_width=True,
-                hide_index=True,
+                use_container_width=True, hide_index=True,
             )
-
             gb1, gb2 = st.columns(2)
             with gb1:
-                fig_mod = px.bar(
-                    gat_graph_bench_df, x="Algorithm", y="Graph_Modularity", color="Algorithm",
-                    title="Road-Network Graph Modularity (Higher is Better)",
-                )
+                fig_mod = px.bar(gat_graph_bench_df, x="Algorithm", y="Graph_Modularity", color="Algorithm", title="Road-Network Graph Modularity (Higher is Better)")
                 fig_mod.update_layout(showlegend=False, xaxis_title="")
                 st.plotly_chart(fig_mod, use_container_width=True)
             with gb2:
-                fig_cont = px.bar(
-                    gat_graph_bench_df, x="Algorithm", y="Road_Edge_Continuity_Pct", color="Algorithm",
-                    title="Connected Junction Continuity % (Higher is Better)",
-                )
-                fig_cont.update_layout(showlegend=False, xaxis_title="", yaxis_range=[50, 95])
+                fig_cont = px.bar(gat_graph_bench_df, x="Algorithm", y="Road_Edge_Continuity_Pct", color="Algorithm", title="Connected Junction Continuity % (Higher is Better)")
+                fig_cont.update_layout(showlegend=False, xaxis_title="", yaxis_range=[55, 95])
                 st.plotly_chart(fig_cont, use_container_width=True)
 
+        if gat_dec_ablation_df is not None:
+            st.markdown("---")
+            st.subheader("2. Deep Clustering Component Ablation (Proving Attention + DEC Necessity)")
+            st.caption(
+                "Removing DEC KL-divergence fine-tuning collapses Silhouette from 0.6250 to 0.1255. Replacing GATv2 dynamic attention with uniform GCN "
+                "reduces Silhouette by 19.1% (0.5054) and worsens Davies-Bouldin by 49.1% (0.7223 vs. 0.4844) due to spatial over-smoothing."
+            )
+            st.dataframe(gat_dec_ablation_df, use_container_width=True, hide_index=True)
+
+            ab1, ab2 = st.columns(2)
+            with ab1:
+                fig_ab_sil = px.bar(
+                    gat_dec_ablation_df, x="Model_Variant", y="Silhouette", color="Model_Variant",
+                    title="Component Ablation: Latent Silhouette Score (Higher Better)",
+                )
+                fig_ab_sil.update_layout(showlegend=False, xaxis_title="")
+                st.plotly_chart(fig_ab_sil, use_container_width=True)
+            with ab2:
+                fig_ab_dbi = px.bar(
+                    gat_dec_ablation_df, x="Model_Variant", y="Davies_Bouldin", color="Model_Variant",
+                    title="Component Ablation: Davies-Bouldin Index (Lower Better)",
+                )
+                fig_ab_dbi.update_layout(showlegend=False, xaxis_title="")
+                st.plotly_chart(fig_ab_dbi, use_container_width=True)
+
+        if gat_k_sweep_df is not None:
+            st.markdown("---")
+            st.subheader("3. Optimal Regime Count Audit (GATv2-DEC Sensitivity Across K = 4 to 8)")
+            ks1, ks2 = st.columns([1.3, 1])
+            with ks1:
+                fig_k = go.Figure()
+                fig_k.add_trace(go.Scatter(x=gat_k_sweep_df["K"], y=gat_k_sweep_df["Silhouette"], mode="lines+markers", name="Silhouette (Higher Better)", line=dict(color="#2563eb", width=3), marker=dict(size=9)))
+                fig_k.add_trace(go.Scatter(x=gat_k_sweep_df["K"], y=gat_k_sweep_df["Davies_Bouldin"], mode="lines+markers", name="Davies-Bouldin (Lower Better)", line=dict(color="#dc2626", width=3), marker=dict(size=9)))
+                fig_k.add_trace(go.Scatter(x=gat_k_sweep_df["K"], y=gat_k_sweep_df["Graph_Modularity"], mode="lines+markers", name="Graph Modularity", line=dict(color="#16a34a", width=2.5, dash="dot"), marker=dict(size=8)))
+                fig_k.add_vline(x=6, line_dash="dash", line_color="#16a34a", line_width=2, annotation_text="Optimal K = 6")
+                fig_k.update_layout(
+                    title="GATv2-DEC Cluster Quality & Modularity Across Regime Count K",
+                    xaxis_title="Number of Traffic Regimes (K)", yaxis_title="Metric Score",
+                    legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
+                )
+                st.plotly_chart(fig_k, use_container_width=True)
+            with ks2:
+                st.dataframe(gat_k_sweep_df, use_container_width=True, hide_index=True)
+
         if gat_emb_df is not None:
-            st.markdown("#### Learned 16-D GATv2-DEC Road Embedding Space (2D PCA Projection)")
+            st.markdown("---")
+            st.subheader("4. Learned 16-D GATv2-DEC Road Embedding Space (2D PCA Projection)")
             fig_emb = px.scatter(
                 gat_emb_df, x="emb_x", y="emb_y", color="gat_regime",
                 hover_name="road_name", hover_data=["highway_class", "unified_stress", "was_unrecorded"],
-                color_discrete_map=REGIME_COLORS,
-                opacity=0.75,
+                color_discrete_map=REGIME_COLORS, opacity=0.75,
                 labels={"emb_x": "Latent Component 1 (PCA)", "emb_y": "Latent Component 2 (PCA)", "gat_regime": "GATv2-DEC Regime"},
                 title="Separation of 3,379 Kolkata Road Segments in Learned GATv2-DEC Embedding Space",
             )
@@ -700,7 +831,7 @@ with tab2:
                     weight=2, dash_array="4, 4", opacity=0.85,
                 ).add_to(m)
 
-        st_folium(m, use_container_width=True, height=530, returned_objects=[], key="stress_road_map_v4")
+        st_folium(m, use_container_width=True, height=530, returned_objects=[], key="stress_road_map_v41")
 
         if road_stress_df is not None:
             st.markdown("#### Highest-Stress Named Kolkata Arterial Corridors")
@@ -737,7 +868,7 @@ with tab2:
                     color=col, weight=2, fill=True, fill_color=col, fill_opacity=0.72,
                     popup=f"<b>{row['time_window']}</b><br>{row['nearest_road']} ({row['areas']})<br>Red Inc: {int(row['incidents'])} | Risk: {row['avg_risk']:.3f}",
                 ).add_to(m_st)
-            st_folium(m_st, use_container_width=True, height=500, returned_objects=[], key="spatiotemporal_map_v4")
+            st_folium(m_st, use_container_width=True, height=500, returned_objects=[], key="spatiotemporal_map_v41")
             st.dataframe(st_sub, use_container_width=True, hide_index=True)
 
     else:
@@ -747,7 +878,7 @@ with tab2:
             st.markdown("**Left: Metric DBSCAN (Corridor-Shaped, Noise Filtered — Silhouette 0.6423)**")
             m_l = make_basemap([22.555, 88.360], 11)
             add_dbscan_markers(m_l, filtered, cluster_col)
-            st_folium(m_l, use_container_width=True, height=470, returned_objects=[], key="cmp_dbscan_v4")
+            st_folium(m_l, use_container_width=True, height=470, returned_objects=[], key="cmp_dbscan_v41")
         with c_right:
             st.markdown("**Right: K-Means (k=6 Forced Partitions, 0% Noise — Silhouette 0.3869)**")
             m_r = make_basemap([22.555, 88.360], 11)
@@ -758,7 +889,7 @@ with tab2:
                     location=[float(pt["latitude"]), float(pt["longitude"])],
                     radius=3, color=palette[kid], fill=True, fill_opacity=0.65,
                 ).add_to(m_r)
-            st_folium(m_r, use_container_width=True, height=470, returned_objects=[], key="cmp_kmeans_v4")
+            st_folium(m_r, use_container_width=True, height=470, returned_objects=[], key="cmp_kmeans_v41")
 
 # =====================================================================
 # TAB 3: COMPLETE CLASSICAL POINT AUDIT (DBSCAN, HDBSCAN, K-MEANS, HAC)
@@ -976,7 +1107,7 @@ with tab6:
                 spd = float(pt["speed_kmh"])
                 c = "#dc2626" if spd < 10.0 else ("#f59e0b" if spd < 25.0 else "#16a34a")
                 folium.CircleMarker(location=[float(pt["lat"]), float(pt["lon"])], radius=3, color=c, fill=True, fill_color=c, fill_opacity=0.8).add_to(wm_map)
-            st_folium(wm_map, use_container_width=True, height=430, returned_objects=[], key="webel_gps_map_v4")
+            st_folium(wm_map, use_container_width=True, height=430, returned_objects=[], key="webel_gps_map_v41")
 
         st.markdown("---")
         st.download_button(

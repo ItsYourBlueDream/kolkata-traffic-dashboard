@@ -1,0 +1,6 @@
+Model_Variant,K,Silhouette,Davies_Bouldin,Graph_Modularity,Edge_Continuity_Pct,Selected
+GATv2-DEC (K=4),4,0.5729,0.5963,0.5964,87.4,False
+GATv2-DEC (K=5),5,0.54,0.6501,0.6846,89.4,False
+GATv2-DEC (K=6),6,0.625,0.4844,0.6587,88.0,True
+GATv2-DEC (K=7),7,0.5391,0.6392,0.7125,88.5,False
+GATv2-DEC (K=8),8,0.5077,0.7607,0.7204,86.7,False

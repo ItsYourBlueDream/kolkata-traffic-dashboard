@@ -1,0 +1,7 @@
+Model,CV_MAE_Stress,CV_RMSE_Stress,CV_R2,Category
+GATv2 Semi-Supervised (Ours),7.14,10.03,0.7423,Graph Neural Net
+1-Hop Road Neighbor Average,6.69,10.34,0.7266,Graph Heuristic
+Random Forest (Topology Only),7.63,10.41,0.7229,Non-Graph Tabular
+GraphSAGE (Mean Aggregation),8.92,11.63,0.6537,Graph Neural Net
+GCN (Uniform Neighbor Conv),9.17,11.93,0.6356,Graph Neural Net
+"MLP (Topology Only, No Graph)",13.85,16.67,0.2888,Non-Graph Tabular

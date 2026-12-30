@@ -1,0 +1,5 @@
+Model_Variant,K,Silhouette,Davies_Bouldin,Graph_Modularity,Edge_Continuity_Pct
+"GCN-GAE + K-Means (No Attention, No DEC)",6,0.1167,2.2683,0.7197,92.5
+GCN-DEC (No Dynamic Attention),6,0.5054,0.7223,0.7279,91.5
+GATv2-GAE + K-Means (No DEC KL Fine-Tuning),6,0.1255,2.0787,0.6047,86.7
+GATv2-DEC (Full Proposed Model),6,0.625,0.4844,0.6587,88.0
