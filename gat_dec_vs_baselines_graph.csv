@@ -1,0 +1,6 @@
+Algorithm,Clusters,Noise_Pct,Silhouette,Davies_Bouldin,Graph_Modularity,Road_Edge_Continuity_Pct,Stress_Regime_R2
+"K-Means (k=6, Euclidean)",6,0.0,0.1557,1.6672,0.4815,75.1,0.3703
+"HAC — Ward (k=6, Euclidean)",6,0.0,0.1546,1.9146,0.4949,78.7,0.0707
+DBSCAN (Euclidean),12,17.1,0.1074,1.2653,0.3599,68.7,0.0705
+HDBSCAN (Euclidean),4,5.5,0.1993,1.6238,0.3985,79.3,0.0313
+"GATv2-DEC (Ours, Road-Graph DL)",6,0.0,0.6592,0.4384,0.6447,85.3,0.1728

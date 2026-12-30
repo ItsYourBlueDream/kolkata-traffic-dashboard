@@ -1,0 +1,16 @@
+Subset,Algorithm,Clusters,Noise_Pct,Silhouette,Davies_Bouldin
+"All Incidents (n=3,025)",DBSCAN (eps=950m),21,68.8,0.3998,0.6002
+"All Incidents (n=3,025)",HDBSCAN (mcs=15),28,58.3,0.4795,0.5853
+"All Incidents (n=3,025)",K-Means (k=6),6,0.0,0.3763,0.7947
+"All Incidents (n=3,025)",HAC — Ward (k=6),6,0.0,0.3018,0.9961
+"All Incidents (n=3,025)",HAC — Average (k=6),6,0.0,0.2776,0.9511
+"High-Congestion Red (n=1,063)",DBSCAN (eps=900m),26,73.7,0.6423,0.4392
+"High-Congestion Red (n=1,063)",HDBSCAN (mcs=7),44,32.5,0.4202,0.6738
+"High-Congestion Red (n=1,063)",K-Means (k=6),6,0.0,0.3869,0.7693
+"High-Congestion Red (n=1,063)",HAC — Ward (k=6),6,0.0,0.3027,0.8891
+"High-Congestion Red (n=1,063)",HAC — Average (k=6),6,0.0,0.3152,0.8909
+High-Risk Red (n=357),DBSCAN (eps=1300m),13,71.7,0.5663,0.5332
+High-Risk Red (n=357),HDBSCAN (mcs=6),19,44.5,0.4546,0.5448
+High-Risk Red (n=357),K-Means (k=6),6,0.0,0.3834,0.7801
+High-Risk Red (n=357),HAC — Ward (k=6),6,0.0,0.3381,0.9439
+High-Risk Red (n=357),HAC — Average (k=6),6,0.0,0.3394,0.8551

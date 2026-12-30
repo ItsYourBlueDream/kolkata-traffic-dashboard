@@ -1,0 +1,724 @@
+node_id,road_name,highway_class,gat_predicted_stress,gat_inferred_tier,degree,mid_lat,mid_lon
+2753,Satin Sen Sarani,secondary,65.6,Critical Stress,12,22.58073745,88.40111759999999
+3336,Satin Sen Sarani,secondary,65.6,Critical Stress,12,22.5807297,88.4009781
+3335,Duttabad Road,secondary,65.4,Critical Stress,12,22.580706650000003,88.40126065
+2565,Rash Behari Avenue Connector,primary,64.8,High Stress,8,22.51950175,88.3762052
+2564,Rash Behari Avenue Connector,primary,64.8,High Stress,8,22.51957735,88.37623645
+2563,Unnamed Secondary,secondary,64.7,High Stress,8,22.51943515,88.37597439999999
+1329,Unnamed Primary,primary,64.6,High Stress,7,22.584325749999998,88.34942515
+1328,Unnamed Primary,primary,64.1,High Stress,6,22.584420350000002,88.3494636
+1731,Rash Behari Avenue Connector,primary,63.9,High Stress,10,22.5196142,88.375861
+1628,Prince Anwar Shah Road,secondary,63.6,High Stress,20,22.50292685,88.36723675
+1627,Prince Anwar Shah Road,secondary,63.3,High Stress,20,22.50285845,88.3672976
+2562,Rash Behari Avenue Connector,primary,62.6,High Stress,15,22.5197295,88.37579285
+2754,Eastern Metropolitan Bypass,primary,62.2,High Stress,12,22.58080865,88.4011567
+2941,Eastern Metropolitan Bypass,primary,62.2,High Stress,12,22.5808086,88.40102135000001
+2940,Eastern Metropolitan Bypass,primary,62.0,High Stress,12,22.5806462,88.4012145
+544,Hazra Road,secondary,61.9,High Stress,4,22.523670199999998,88.343047
+2827,Eastern Metropolitan Bypass,primary,61.9,High Stress,12,22.58064785,88.40107565
+2591,Acharya Jagadish Chandra Bose Road,primary,61.7,High Stress,7,22.54115535,88.3571772
+2590,Acharya Jagadish Chandra Bose Road,primary,61.6,High Stress,7,22.541018899999997,88.35715255
+565,Unnamed Secondary,secondary,61.0,High Stress,12,22.626913400000003,88.46276333333333
+1243,Strand Road,secondary,60.7,High Stress,4,22.584827500000003,88.35090095000001
+2285,Rash Behari Avenue Connector,primary,60.4,High Stress,7,22.51944075,88.37743495000001
+667,Rash Behari Avenue Connector,primary,60.0,High Stress,9,22.51936906666667,88.3798426
+1624,Hazra Road,secondary,59.7,High Stress,4,22.5235414,88.34250664999999
+2561,Rash Behari Avenue Connector,primary,59.0,High Stress,12,22.5197227,88.37557335
+576,RBC Road,secondary,58.9,High Stress,2,22.585707366666668,88.3436459
+194,Strand Road,secondary,58.1,High Stress,2,22.573763149999998,88.3455868
+1291,Unnamed Primary,primary,57.8,High Stress,7,22.567470466666666,88.31468343333331
+1226,Akra Station Road,secondary,56.7,High Stress,4,22.526529175,88.250173775
+1062,Acharya Jagadish Chandra Bose Road,primary,56.5,High Stress,7,22.54098305,88.35773194999999
+1099,Acharya Jagadish Chandra Bose Road,primary,56.4,High Stress,7,22.54112715,88.35773065000001
+2981,Unnamed Secondary,secondary,55.5,High Stress,11,22.5635166,88.33872844999999
+695,Unnamed Secondary,secondary,55.2,High Stress,11,22.5635027,88.33855195
+1772,Unnamed Secondary,secondary,55.0,High Stress,11,22.5637535,88.3384851
+1234,Akra Station Road,secondary,54.9,High Stress,2,22.52394455,88.24769535
+3020,Unnamed Secondary,secondary,54.8,High Stress,11,22.563585,88.3387881
+1058,Judges Court Road,secondary,54.6,High Stress,7,22.52475745,88.33260725
+582,Unnamed Secondary,secondary,54.6,High Stress,5,22.58492955,88.34410195
+694,Unnamed Secondary,secondary,53.9,High Stress,11,22.56373155,88.3386962
+1883,Unnamed Secondary,secondary,53.8,High Stress,11,22.56359305,88.3384005
+2381,NH12,trunk,52.9,High Stress,11,22.5668541,88.3130367
+2379,NH12,trunk,52.6,High Stress,11,22.5667656,88.31297405000001
+73,Beleghata Main Road,secondary,52.5,High Stress,10,22.56426145,88.38931795
+2559,Rash Behari Avenue Connector,primary,52.4,High Stress,9,22.519807999999998,88.3753557
+2558,Rash Behari Avenue Connector,primary,52.4,High Stress,9,22.519883200000002,88.37538995
+2560,Bijon Flyover,primary,52.2,High Stress,8,22.519903900000003,88.3751274
+41,Park Street,secondary,51.9,High Stress,6,22.551931500000002,88.3534424
+619,Rash Behari Avenue Connector,primary,51.9,High Stress,8,22.519874950000002,88.3751929
+1293,Rajarhat Road,primary,51.8,High Stress,25,22.631342100000005,88.45212129999999
+76,Bijon Flyover,primary,51.8,High Stress,8,22.5199551,88.37521265000001
+3092,Mirza Ghalib Street,secondary,51.2,High Stress,4,22.5525917,88.3529723
+13,Mirza Ghalib Street,secondary,50.8,High Stress,5,22.55705143333333,88.35428833333333
+260,Strand Road,secondary,50.4,High Stress,2,22.552298433333334,88.33150166666667
+144,Unnamed Primary,primary,50.4,High Stress,4,22.584872533333336,88.34317763333333
+94,Kona Expressway,trunk,50.2,High Stress,9,22.579250333333334,88.2980338
+3057,Rajarhat Road,primary,50.2,High Stress,29,22.631380299999996,88.45216374999998
+595,Kona Expressway,trunk,50.2,High Stress,9,22.5792998,88.29806536666666
+2602,Unnamed Secondary,secondary,50.0,High Stress,4,22.5724249,88.33345800000001
+381,Hazra Road,secondary,49.9,High Stress,2,22.5234953,88.3447443
+926,Unnamed Secondary,secondary,49.8,High Stress,2,22.53588745,88.25519464999999
+1174,Unnamed Secondary,secondary,49.8,High Stress,1,22.5867107,88.3419218
+1774,Unnamed Primary,primary,49.7,High Stress,6,22.585602899999998,88.34405035
+2877,Park Street,secondary,49.5,High Stress,4,22.55260905,88.35287464999999
+752,Unnamed Primary,primary,49.1,High Stress,6,22.585390349999997,88.34400335
+70,Unnamed Secondary,secondary,49.0,High Stress,2,22.534070149999998,88.3728704
+566,Unnamed Secondary,secondary,48.7,High Stress,15,22.626944966666667,88.46246706666666
+986,RBC Road,secondary,48.7,High Stress,8,22.5851877,88.34363405
+689,Eden Garden Road,secondary,48.3,High Stress,12,22.5633285,88.341188975
+538,Netaji Subhash Chandra Bose Road,primary,47.6,High Stress,7,22.465749250000002,88.3775212
+2642,Prince Anwar Shah Road,secondary,47.4,High Stress,12,22.501347600000003,88.34519535
+262,Vidyasagar Flyover Ramp,secondary,47.1,High Stress,4,22.54431645,88.33075360000001
+358,Mayo Road,secondary,47.0,High Stress,16,22.56178035,88.34777414999999
+2641,Prince Anwar Shah Road,secondary,46.9,High Stress,12,22.50134815,88.3451345
+2705,Acharya Jagadish Chandra Bose Road,primary,46.8,High Stress,14,22.5417019,88.3480943
+1975,Raja Subodh Chandra Mullick Road,primary,46.7,High Stress,7,22.465763,88.37782175000001
+776,Prince Anwar Shah Road,secondary,46.6,High Stress,12,22.5013493,88.34500765
+301,Belghoria Expressway,motorway,46.5,High Stress,10,22.652625966666665,88.34312113333333
+1978,Prince Anwar Shah Road,secondary,46.5,High Stress,12,22.5014351,88.34505970000001
+1648,Bankim Setu,primary,46.4,High Stress,2,22.5818297,88.33328105
+662,Rash Behari Avenue Connector,primary,46.3,High Stress,5,22.517782066666665,88.3862113
+663,Rash Behari Avenue Connector,primary,46.2,High Stress,5,22.5178366,88.38626883333332
+2161,Unnamed Primary,primary,46.1,High Stress,2,22.56692545,88.31298100000001
+691,Strand Road,secondary,46.0,High Stress,13,22.564501749999998,88.33916124999999
+3290,New Town Road,primary,46.0,High Stress,8,22.563224666666667,88.4868478
+3113,New Town Road,primary,46.0,High Stress,8,22.563335566666666,88.48688893333333
+1235,Strand Road,secondary,45.9,High Stress,13,22.56449715,88.33938995
+723,Jessore Road,primary,45.9,High Stress,13,22.624533633333332,88.4164034
+743,Jessore Road,primary,45.8,High Stress,13,22.624592233333335,88.41631696666667
+1610,Hazra Road,secondary,45.8,High Stress,16,22.52370365,88.34563745
+1670,Ganesh Chandra Road,secondary,45.7,High Stress,4,22.564867800000002,88.35937915
+1133,Mayo Road,secondary,45.5,High Stress,17,22.56201125,88.34794065
+1393,Netaji Subhash Chandra Bose Road,primary,45.3,High Stress,8,22.46571495,88.37752895
+522,1st Avenue,secondary,45.3,High Stress,17,22.596021049999997,88.40725905
+517,Unnamed Secondary,secondary,45.3,High Stress,17,22.5959378,88.4073166
+2778,Andul Road,primary,45.3,High Stress,4,22.5808369,88.2530828
+666,Rash Behari Avenue Connector,primary,45.2,High Stress,4,22.51945815,88.38064815
+1671,Ganesh Chandra Road,secondary,45.2,High Stress,4,22.56489265,88.35935309999999
+146,Dobson Road,secondary,44.9,Moderate Stress,3,22.58763065,88.33775615
+1798,Deshapran Sashmal Road,primary,44.8,Moderate Stress,12,22.5013924,88.34493665
+1979,Deshapran Sashmal Road,primary,44.5,Moderate Stress,12,22.50139145,88.34519155
+801,Deshapran Sashmal Road,primary,44.4,Moderate Stress,12,22.50152655,88.34495285
+1125,Unnamed Primary,primary,44.2,Moderate Stress,4,22.568263400000003,88.31474776666668
+299,Belghoria Expressway,motorway,44.1,Moderate Stress,9,22.652556399999998,88.34298589999999
+2707,Acharya Jagadish Chandra Bose Road,primary,44.0,Moderate Stress,12,22.541558600000002,88.34725575
+750,Unnamed Primary,primary,43.7,Moderate Stress,5,22.585633299999998,88.34438614999999
+2610,Kona Expressway,trunk,43.6,Moderate Stress,6,22.5679375,88.308348
+1075,Bankim Setu,primary,43.6,Moderate Stress,8,22.58181955,88.33530529999999
+2609,Kona Expressway,trunk,43.5,Moderate Stress,6,22.567871500000003,88.30829745
+2184,Kidderpore Road,secondary,43.4,Moderate Stress,12,22.545061200000003,88.3314918
+1269,Unnamed Secondary,secondary,43.4,Moderate Stress,4,22.57403445,88.33468835
+748,Rabindra Setu,primary,43.3,Moderate Stress,5,22.5857653,88.34439895
+3009,Diamond Harbour Road,trunk,43.3,Moderate Stress,4,22.4691395,88.3093709
+1766,Ashutosh Mukhejee Road,primary,43.2,Moderate Stress,13,22.54165305,88.3472057
+2307,Raja Dinendra Street,secondary,43.2,Moderate Stress,2,22.59646695,88.3773641
+2864,Canal East Road,secondary,43.2,Moderate Stress,2,22.5599708,88.39862335000001
+1268,Unnamed Secondary,secondary,43.2,Moderate Stress,4,22.57396285,88.33472945
+2003,Acharya Jagadish Chandra Bose Road,primary,43.1,Moderate Stress,13,22.541738350000003,88.34728245
+82,Bankim Setu,primary,43.1,Moderate Stress,7,22.581837550000003,88.333676
+2002,Ashutosh Mukhejee Road,primary,43.0,Moderate Stress,13,22.5416439,88.3473325
+2708,Acharya Jagadish Chandra Bose Road,primary,43.0,Moderate Stress,13,22.541727899999998,88.3474597
+838,Unnamed Primary,primary,43.0,Moderate Stress,10,22.613406400000002,88.27129819999999
+3331,Dum Dum Road Underpass,primary,42.9,Moderate Stress,4,22.6197287,88.3923334
+2780,Unnamed Primary,primary,42.8,Moderate Stress,3,22.5813056,88.25235964999999
+2779,Andul Road,primary,42.8,Moderate Stress,3,22.5813056,88.25235964999999
+1895,Kazi Nazrul Islam Avenue,primary,42.7,Moderate Stress,6,22.5995804,88.40616700000001
+2045,Kazi Nazrul Islam Avenue,primary,42.6,Moderate Stress,6,22.599578,88.4063819
+2320,Unnamed Secondary,secondary,42.6,Moderate Stress,7,22.5755124,88.4284606
+660,Rash Behari Avenue Connector,primary,42.6,Moderate Stress,5,22.51393015,88.3968156
+661,Rash Behari Avenue Connector,primary,42.6,Moderate Stress,5,22.513822349999998,88.39676545
+2007,Unnamed Secondary,secondary,42.4,Moderate Stress,5,22.585498549999997,88.42217245
+1546,Garfa Main Road,secondary,42.2,Moderate Stress,3,22.49814755,88.38033003333334
+738,Jawaharlal Nehru Road,primary,42.2,Moderate Stress,14,22.541958700000002,88.34725765
+3332,Dum Dum Road Underpass,primary,42.1,Moderate Stress,4,22.6197035,88.3923424
+767,Deshapran Sashmal Road,primary,42.1,Moderate Stress,13,22.49919905,88.3453395
+3281,Cathedral Road,secondary,42.1,Moderate Stress,19,22.543933199999998,88.345595
+2185,Unnamed Secondary,secondary,42.1,Moderate Stress,5,22.5854589,88.42202835
+2706,Jawaharlal Nehru Road,primary,42.0,Moderate Stress,14,22.54187785,88.34736265000001
+2947,Bankim Setu,primary,41.9,Moderate Stress,5,22.58172725,88.33409359999999
+2686,Acharya Prafulla Chandra Road,primary,41.9,Moderate Stress,9,22.570807350000003,88.371215
+378,Deshapran Sashmal Road,primary,41.9,Moderate Stress,20,22.496424933333333,88.34518923333333
+2688,Acharya Jagadish Chandra Bose Road,primary,41.8,Moderate Stress,9,22.57083635,88.37114025
+2948,Bankim Setu,primary,41.8,Moderate Stress,5,22.58185065,88.33409044999999
+57,Farooque Road,secondary,41.8,Moderate Stress,2,22.54082633333333,88.26260839999999
+2685,Acharya Prafulla Chandra Road,primary,41.7,Moderate Stress,9,22.5709018,88.37126135
+2687,Acharya Jagadish Chandra Bose Road,primary,41.6,Moderate Stress,9,22.570934,88.37118285
+78,Unnamed Secondary,secondary,41.6,Moderate Stress,7,22.5639235,88.3590422
+3274,Unnamed Secondary,secondary,41.6,Moderate Stress,4,22.55239854,88.3715679
+792,Acharya Jagadish Chandra Bose Road,secondary,41.6,Moderate Stress,28,22.5414955,88.34566765
+1145,Ashutosh Mukhejee Road,primary,41.5,Moderate Stress,13,22.5404489,88.34699810000001
+2683,Acharya Jagadish Chandra Bose Road,primary,41.5,Moderate Stress,9,22.5710892,88.37125055
+258,Acharya Jagadish Chandra Bose Road,secondary,41.2,Moderate Stress,28,22.5416941,88.3456776
+712,Unnamed Secondary,secondary,41.2,Moderate Stress,5,22.471319433333335,88.3859303
+1970,Unnamed Secondary,secondary,41.2,Moderate Stress,5,22.47139896666667,88.38589603333334
+2221,Budge Budge Trunk Road,secondary,40.7,Moderate Stress,3,22.49585855,88.22218505000001
+465,Street Number 13,secondary,40.7,Moderate Stress,7,22.57738895,88.42818315
+1180,Bankim Setu,primary,40.6,Moderate Stress,11,22.581737500000003,88.33332544999999
+899,Unnamed Secondary,secondary,40.6,Moderate Stress,4,22.517980899999998,88.46602949999999
+1381,NH12;NH16,trunk,40.5,Moderate Stress,5,22.619257833333332,88.28485816666667
+1009,Unnamed Secondary,secondary,40.4,Moderate Stress,6,22.46404935,88.31013494999999
+1006,James Long Sarani,secondary,40.4,Moderate Stress,6,22.4640736,88.31005575
+863,Unnamed Secondary,secondary,40.3,Moderate Stress,7,22.587588,88.4207538
+3010,Acharya Prafulla Chandra Road,primary,40.3,Moderate Stress,12,22.5720301,88.37181179999999
+2999,Kazi Nazrul Islam Avenue,primary,40.2,Moderate Stress,4,22.59995835,88.40680385
+1211,Unnamed Secondary,secondary,40.2,Moderate Stress,3,22.60450035,88.24223029999999
+859,Unnamed Secondary,secondary,40.0,Moderate Stress,7,22.587527549999997,88.42057825
+3027,Street Number 13,secondary,39.9,Moderate Stress,9,22.58398065,88.42304820000001
+3111,Unnamed Primary,primary,39.9,Moderate Stress,7,22.605373049999997,88.3686693
+2985,Unnamed Primary,primary,39.9,Moderate Stress,6,22.58602225,88.3439505
+1547,Garfa Main Road,secondary,39.9,Moderate Stress,2,22.49938655,88.38390655
+234,Khirode Vidyavinode Avenue,primary,39.9,Moderate Stress,7,22.60537875,88.3687625
+1907,Street Number 13,secondary,39.9,Moderate Stress,9,22.5840313,88.42317994999999
+1642,Lower Foreshore Road,secondary,39.8,Moderate Stress,3,22.578707100000003,88.3368165
+1840,Bankim Setu,primary,39.8,Moderate Stress,7,22.586218733333336,88.3399599
+1641,Lower Foreshore Road,secondary,39.8,Moderate Stress,3,22.578644349999998,88.33688695000001
+188,Strand Bank Road,secondary,39.7,Moderate Stress,2,22.594438150000002,88.35328767499999
+2038,Strand Road,secondary,39.6,Moderate Stress,2,22.5935719,88.35307725
+1584,Jessore Road,primary,39.5,Moderate Stress,4,22.6355092,88.42564906666667
+1801,Acharya Jagadish Chandra Bose Road,primary,39.3,Moderate Stress,10,22.5721572,88.37175364999999
+80,Unnamed Primary,primary,39.3,Moderate Stress,2,22.5861879,88.3436317
+2954,Radha Gobinda Kar Road,primary,39.2,Moderate Stress,6,22.6053976,88.3846157
+1039,Queensway,secondary,39.1,Moderate Stress,10,22.5459609,88.34742130000001
+791,Jessore Road,primary,39.0,Moderate Stress,13,22.635634633333336,88.42585480000001
+2972,Diamond Harbour Road,primary,38.7,Moderate Stress,7,22.5302669,88.3265471
+1726,Diamond Harbour Road,primary,38.7,Moderate Stress,7,22.530280349999998,88.3264848
+2464,Garia Main Road,primary,38.6,Moderate Stress,11,22.46576885,88.3779521
+3011,Acharya Jagadish Chandra Bose Road,primary,38.6,Moderate Stress,4,22.57327825,88.3722895
+2893,Belghoria Expressway,motorway,38.6,Moderate Stress,2,22.64977315,88.39538189999999
+2467,Garia Main Road,primary,38.3,Moderate Stress,11,22.465687850000002,88.3781885
+2239,Garden Reach Flyover,secondary,38.2,Moderate Stress,4,22.51968435,88.3231153
+2466,Garia Main Road,primary,38.2,Moderate Stress,11,22.4656607,88.37802640000001
+2238,Garden Reach Flyover,secondary,38.2,Moderate Stress,4,22.519713950000003,88.32313794999999
+588,Vidyasagar Flyover Ramp,secondary,38.1,Moderate Stress,2,22.5457821,88.3313536
+2141,Unnamed Secondary,secondary,38.1,Moderate Stress,7,22.5984427,88.4158937
+2140,Unnamed Secondary,secondary,38.0,Moderate Stress,7,22.59851045,88.4156003
+108,Unnamed Secondary,secondary,38.0,Moderate Stress,3,22.5910947,88.3433101
+1608,Deshapran Sashmal Road,primary,37.9,Moderate Stress,2,22.4965641,88.3455101
+252,Surendra Nath Bannerjee Road,secondary,37.9,Moderate Stress,11,22.5607869,88.3629477
+81,Bankim Setu,primary,37.6,Moderate Stress,11,22.5845862,88.33809592
+698,Eastern Metropolitan Bypass,primary,37.6,Moderate Stress,4,22.52053445,88.39870794999999
+2051,Vidyasagar Flyover,trunk,37.5,Moderate Stress,5,22.54208105,88.3320009
+133,Garden Reach Road,secondary,37.4,Moderate Stress,4,22.54660065,88.291790475
+2289,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,37.3,Moderate Stress,2,22.5023674,88.38212605000001
+310,NH12,motorway,37.2,Moderate Stress,16,22.656019,88.3194466
+704,Unnamed Primary,primary,37.1,Moderate Stress,4,22.5202438,88.3990867
+1857,Grand Trunk Road,primary,37.0,Moderate Stress,3,22.588806650000002,88.33645745000001
+2064,Unnamed Secondary,secondary,36.9,Moderate Stress,5,22.58259245,88.42416829999999
+3008,Diamond Harbour Road,trunk,36.9,Moderate Stress,8,22.46180885,88.30694812499999
+3107,Street Number 13,secondary,36.8,Moderate Stress,5,22.582529100000002,88.4240534
+2318,Unnamed Secondary,secondary,36.8,Moderate Stress,1,22.59635115,88.3536724
+1656,Radha Gobinda Kar Road,primary,36.7,Moderate Stress,5,22.6052668,88.38416795
+978,Eastern Metropolitan Bypass,primary,36.6,Moderate Stress,0,22.437445,88.39416969999999
+2316,Vidyasagar Flyover,trunk,36.5,Moderate Stress,5,22.5424564,88.33164694999999
+423,Unnamed Secondary,secondary,36.4,Moderate Stress,7,22.5985358,88.41576305
+1070,Kidderpore Road,secondary,36.4,Moderate Stress,7,22.545285633333332,88.33168280000001
+851,Unnamed Secondary,secondary,36.4,Moderate Stress,7,22.59841735,88.41573095
+14,Rafi Ahmad Kidwai Road,secondary,36.4,Moderate Stress,7,22.5552046,88.3567303
+2549,Ashutosh Mukhejee Road,primary,36.2,Moderate Stress,17,22.5400271,88.34704055
+2386,NH12,trunk,36.2,Moderate Stress,6,22.5672056,88.3116703
+2384,NH12,trunk,36.2,Moderate Stress,6,22.56729715,88.3117149
+2383,NH12,trunk,36.1,Moderate Stress,6,22.56733815,88.31142009999999
+2900,Unnamed Secondary,secondary,36.0,Moderate Stress,2,22.530502900000002,88.37246694999999
+323,SH2,primary,35.9,Moderate Stress,9,22.652779400000004,88.34302246666668
+1541,Chetla Road,secondary,35.9,Moderate Stress,2,22.50991295,88.33857555
+564,SH3,primary,35.8,Moderate Stress,1,22.614136275,88.50859854999999
+2309,Unnamed Secondary,secondary,35.7,Moderate Stress,4,22.591915399999998,88.3437654
+178,Kalkipur Road (Prince Anwar Shah Bypass Connector),secondary,35.7,Moderate Stress,3,22.5040786,88.37428245000001
+2310,Unnamed Secondary,secondary,35.7,Moderate Stress,4,22.591915399999998,88.3437654
+1149,Ashutosh Mukhejee Road,primary,35.4,Moderate Stress,4,22.5296017,88.34545625
+3132,Acharya Jagadish Chandra Bose Road,primary,35.4,Moderate Stress,9,22.54109675,88.35856285
+189,Unnamed Secondary,secondary,35.4,Moderate Stress,4,22.596337833333337,88.35453106666667
+702,Eastern Metropolitan Bypass,primary,35.3,Moderate Stress,4,22.51809605,88.4001987
+3109,Unnamed Primary,primary,35.3,Moderate Stress,2,22.5555192,88.5043255
+2288,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,35.2,Moderate Stress,4,22.5027256,88.3810136
+2142,Unnamed Secondary,secondary,35.1,Moderate Stress,12,22.58077683333333,88.33424303333334
+815,Unnamed Secondary,secondary,35.1,Moderate Stress,2,22.5891128,88.34202999999998
+2644,Hari Mohan Basu Road,secondary,35.1,Moderate Stress,7,22.58703115,88.3399392
+516,Unnamed Secondary,secondary,35.1,Moderate Stress,18,22.57389375,88.42771655
+126,Unnamed Secondary,secondary,34.9,Moderate Stress,4,22.57335815,88.3482906
+862,Unnamed Secondary,secondary,34.9,Moderate Stress,9,22.5970857,88.40951475
+2298,Andul Road,primary,34.9,Moderate Stress,5,22.5821944,88.25104114999999
+2308,Unnamed Secondary,secondary,34.8,Moderate Stress,3,22.592266799999997,88.34391285
+172,Vidyasagar Flyover,trunk,34.8,Moderate Stress,2,22.550566699999997,88.33179394999999
+857,Unnamed Secondary,secondary,34.7,Moderate Stress,9,22.5970686,88.40937654999999
+843,Unnamed Secondary,secondary,34.5,Moderate Stress,9,22.59719295,88.40957075
+2139,Unnamed Secondary,secondary,34.5,Moderate Stress,9,22.5973026,88.40954479999999
+860,Unnamed Secondary,secondary,34.5,Moderate Stress,9,22.5971354,88.40926125
+510,Unnamed Secondary,secondary,34.5,Moderate Stress,9,22.59726215,88.4093735
+149,Unnamed Primary,primary,34.3,Moderate Stress,4,22.600253933333335,88.3047614
+367,Satyen Bose Road,secondary,34.3,Moderate Stress,4,22.56340429090909,88.26287609999999
+763,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,34.2,Moderate Stress,5,22.50337706666667,88.3776759
+2287,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,34.1,Moderate Stress,2,22.50306055,88.3799764
+306,NH12,motorway,34.0,Moderate Stress,15,22.655933349999998,88.3193843
+177,Garfa Main Road,secondary,33.8,Moderate Stress,7,22.506166880000002,88.38429744
+814,Unnamed Primary,primary,33.8,Moderate Stress,6,22.5868937,88.34040135000001
+671,Deshapran Sashmal Road,primary,33.8,Moderate Stress,2,22.4954284,88.3455924
+836,Kazi Nazrul Islam Avenue,primary,33.5,Moderate Stress,2,22.608962249999998,88.42742755
+1019,Unnamed Secondary,secondary,33.4,Moderate Stress,0,22.5704965,88.51224996666667
+1714,Garfa Main Road,secondary,33.4,Moderate Stress,6,22.502303249999997,88.38419535
+2202,Biren Roy Road West,secondary,33.4,Moderate Stress,2,22.4865626,88.28221573333333
+1831,Deshapran Sashmal Road,primary,33.3,Moderate Stress,18,22.50246105,88.34502524999999
+1593,Unnamed Secondary,secondary,33.3,Moderate Stress,2,22.5987145,88.35643965
+2301,Barrackpore Trunk Road,primary,33.3,Moderate Stress,4,22.63710815,88.37819885
+810,Street Number 13,secondary,33.2,Moderate Stress,15,22.57783346666667,88.42789423333333
+1715,Garfa Main Road,secondary,33.2,Moderate Stress,8,22.5008576,88.38405305
+2136,Unnamed Primary,primary,33.2,Moderate Stress,2,22.604815950000003,88.29338315
+2082,Acharya Jagadish Chandra Bose Road,primary,33.2,Moderate Stress,12,22.54095075,88.35864085
+1740,Deshapran Sashmal Road,primary,33.2,Moderate Stress,18,22.50236315,88.34520035
+1924,State Highway 1,primary,33.1,Moderate Stress,14,22.5941543,88.3753944
+195,Strand Road,secondary,33.1,Moderate Stress,2,22.5912194,88.35265129999999
+751,Unnamed Primary,primary,33.1,Moderate Stress,8,22.5865903,88.34197485
+18,Cathedral Road,secondary,33.1,Moderate Stress,8,22.54684235,88.3476039
+2286,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,33.0,Moderate Stress,8,22.50229505,88.38323675000001
+215,Eden Garden Road,secondary,33.0,Moderate Stress,15,22.563360749999998,88.341460375
+2385,NH12,trunk,33.0,Moderate Stress,8,22.567393600000003,88.31059400000001
+2036,Acharya Prafulla Chandra Bose Road,primary,33.0,Moderate Stress,14,22.594153499999997,88.3753135
+3337,State Highway 1,primary,32.9,Moderate Stress,14,22.59421535,88.3754009
+2,Acharya Prafulla Chandra Bose Road,primary,32.9,Moderate Stress,14,22.59399095,88.375377
+62,Biswa Bangla Sarani,primary,32.8,Moderate Stress,6,22.59957174,88.47026088
+1330,Bankim Setu,primary,32.8,Moderate Stress,6,22.58687815,88.34046415
+590,Vidyasagar Flyover,trunk,32.7,Moderate Stress,2,22.543907566666665,88.33036853333333
+237,Raja Dinendra Street,secondary,32.6,Moderate Stress,3,22.59846685,88.3769174
+819,RBC Road,secondary,32.5,Moderate Stress,9,22.579019549999998,88.33645905
+95,Vidyasagar Flyover,trunk,32.4,Moderate Stress,4,22.555184266666668,88.32992610000001
+2858,Vidyasagar Flyover,trunk,32.4,Moderate Stress,2,22.5523759,88.33207133333333
+802,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,32.4,Moderate Stress,9,22.502990420000003,88.38000724
+1144,Jawaharlal Nehru Road,primary,32.3,Moderate Stress,14,22.54395165,88.34767595
+1764,Unnamed Secondary,secondary,32.3,Moderate Stress,8,22.562268500000002,88.3585662
+142,Eastern Metropolitan Bypass,primary,32.2,Moderate Stress,6,22.51688505,88.4003605
+1282,SH2,primary,32.2,Moderate Stress,9,22.65254175,88.3457033
+1436,Basanti Highway,primary,32.2,Moderate Stress,3,22.51972755,88.46651005
+1283,SH2,primary,32.1,Moderate Stress,9,22.6524966,88.34551155
+665,Ruby Crossing,primary,32.1,Moderate Stress,16,22.5137114,88.3992798
+635,Rash Behari Avenue Connector,primary,32.0,Moderate Stress,16,22.51355975,88.3992733
+2918,Shri Aurobindo Sarani,primary,32.0,Moderate Stress,18,22.59417275,88.37671395
+1453,Bidhan Nagar Road,primary,32.0,Moderate Stress,18,22.59424355,88.3767306
+1923,Bidhan Nagar Road,primary,32.0,Moderate Stress,14,22.5941674,88.37527165
+2955,Radha Gobinda Kar Road,primary,31.9,Moderate Stress,7,22.6051277,88.38371814999999
+1899,Kazi Nazrul Islam Avenue,primary,31.9,Moderate Stress,4,22.61144695,88.4287633
+2666,Lenin Sarani,secondary,31.8,Moderate Stress,2,22.5623508,88.3607752
+3029,Barrackpore Trunk Road,primary,31.8,Moderate Stress,6,22.6345236,88.3782188
+1146,Ashutosh Mukhejee Road,primary,31.8,Moderate Stress,6,22.53667305,88.34634505
+3072,Bidhan Nagar Road,primary,31.8,Moderate Stress,14,22.59418075,88.3753577
+2978,Radha Gobinda Kar Road,primary,31.7,Moderate Stress,7,22.60520745,88.38397309999999
+1114,NH16,trunk,31.7,Moderate Stress,8,22.594253633333334,88.22416363333332
+1794,Shri Aurobindo Sarani,primary,31.6,Moderate Stress,14,22.594127049999997,88.3753502
+1083,Kazi Nazrul Islam Avenue,primary,31.6,Moderate Stress,15,22.61332465,88.4298724
+1746,Unnamed Primary,primary,31.5,Moderate Stress,7,22.6052159,88.3837793
+1435,Basanti Highway,primary,31.5,Moderate Stress,4,22.51919365,88.46824745
+3071,Shri Aurobindo Sarani,primary,31.4,Moderate Stress,14,22.594143600000002,88.37526975
+529,Unnamed Secondary,secondary,31.3,Moderate Stress,10,22.5986609,88.4141755
+526,Unnamed Secondary,secondary,31.3,Moderate Stress,10,22.5987805,88.41420009999999
+2317,NH12,trunk,31.2,Moderate Stress,9,22.54176185,88.33288215
+317,NH12,motorway,31.2,Moderate Stress,20,22.656739,88.31732505
+2789,Unnamed Secondary,secondary,31.1,Moderate Stress,6,22.57938055,88.33594360000001
+3169,Unnamed Secondary,secondary,31.1,Moderate Stress,6,22.57938055,88.33594360000001
+3170,Lower Foreshore Road,secondary,30.8,Moderate Stress,6,22.57934375,88.33608325
+3302,Unnamed Secondary,secondary,30.8,Moderate Stress,13,22.572580799999997,88.4269316
+1994,Unnamed Primary,primary,30.7,Moderate Stress,5,22.619336699999998,88.46397655
+2550,Ashutosh Mukhejee Road,primary,30.7,Moderate Stress,7,22.537955750000002,88.34657835
+1933,Barrackpore Trunk Road,primary,30.7,Moderate Stress,4,22.6335689,88.37840249999999
+2551,Ashutosh Mukhejee Road,primary,30.7,Moderate Stress,7,22.537968,88.34667909999999
+1566,SH2,primary,30.7,Moderate Stress,13,22.65624665,88.3198197
+182,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,30.7,Moderate Stress,4,22.50381755,88.3718686
+2299,Andul Road,primary,30.6,Moderate Stress,3,22.583441450000002,88.24920155000001
+2297,Unnamed Primary,primary,30.6,Moderate Stress,3,22.583441450000002,88.24920155000001
+840,Kazi Nazrul Islam Avenue,primary,30.6,Moderate Stress,4,22.60873365,88.42714774999999
+2813,SH2,primary,30.5,Moderate Stress,12,22.65618695,88.31997115
+3077,Prince Anwar Shah Road,secondary,30.4,Moderate Stress,18,22.50294445,88.3676739
+2934,Prince Anwar Shah Road,secondary,30.3,Moderate Stress,19,22.5030441,88.36763429999999
+800,Baburam Ghosh Road,secondary,30.3,Moderate Stress,8,22.49305045,88.34529375
+1441,Lake Gardens Flyover,secondary,30.2,Moderate Stress,9,22.507994633333336,88.3530219
+2933,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,30.2,Moderate Stress,19,22.5030048,88.36790805
+2324,Lenin Sarani,secondary,30.2,Moderate Stress,4,22.562865000000002,88.3590784
+185,Lake Gardens Flyover,secondary,30.2,Moderate Stress,9,22.508040566666665,88.35297246666669
+1397,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,30.1,Moderate Stress,19,22.502973500000003,88.36779329999999
+2744,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,30.0,Moderate Stress,19,22.503056450000003,88.3680799
+1977,Prince Anwar Shah Road,secondary,29.9,Moderate Stress,20,22.50307605,88.3677457
+218,Sri Aurobindo Sarani,secondary,29.9,Moderate Stress,16,22.59438235,88.37305875
+1251,Unnamed Secondary,secondary,29.8,Moderate Stress,4,22.592834,88.3441513
+2935,Unnamed Secondary,secondary,29.5,Moderate Stress,20,22.50310305,88.36787395
+520,Unnamed Secondary,secondary,29.5,Moderate Stress,12,22.5980884,88.41078315
+530,Unnamed Secondary,secondary,29.5,Moderate Stress,12,22.59800735,88.41084004999999
+107,Unnamed Secondary,secondary,29.5,Moderate Stress,7,22.5873553,88.34057455
+2811,SH2,primary,29.4,Moderate Stress,14,22.656290849999998,88.31965025
+3305,Unnamed Secondary,secondary,29.3,Moderate Stress,5,22.5614955,88.3584156
+2553,Ashutosh Mukhejee Road,primary,29.2,Moderate Stress,7,22.538332349999997,88.34662395000001
+2745,Unnamed Secondary,secondary,29.2,Moderate Stress,19,22.5031031,88.3680702
+2552,Ashutosh Mukhejee Road,primary,29.1,Moderate Stress,7,22.5383202,88.34673135
+3233,Shakespeare Sarani,secondary,29.1,Moderate Stress,2,22.545738749999998,88.3489972
+987,Chakberia to Ghutiary Sharif Road,secondary,29.0,Moderate Stress,2,22.418216,88.52727192222223
+2315,NH12,trunk,29.0,Moderate Stress,10,22.541654100000002,88.33279
+2762,Unnamed Secondary,secondary,29.0,Moderate Stress,2,22.60016252,88.37644602
+1056,Eastern Metropolitan Bypass,primary,29.0,Moderate Stress,4,22.5151501,88.40144895
+52,Diamond Harbour Road,trunk,29.0,Moderate Stress,6,22.46573235,88.3080362
+1482,Baruipur-Champahati Road,secondary,29.0,Moderate Stress,4,22.41717535,88.5014932
+2814,SH2,primary,29.0,Moderate Stress,16,22.6562226,88.31973875
+997,Taratala Road,secondary,28.9,Moderate Stress,1,22.51433275,88.31340505
+1564,SH2,primary,28.7,Moderate Stress,15,22.6563352,88.3195058
+19,Netaji Subhash Chandra Bose Road,primary,28.7,Moderate Stress,9,22.4929247,88.3452269
+2931,Raja Subodh Chandra Mullick Road,primary,28.6,Moderate Stress,18,22.502922050000002,88.3677499
+2812,SH2,primary,28.6,Moderate Stress,16,22.656230649999998,88.31956145000001
+1290,Netaji Subhash Chandra Bose Road,primary,28.5,Moderate Stress,9,22.4927448,88.3454227
+2761,Raja Dinendra Street,secondary,28.5,Moderate Stress,2,22.60141115,88.37602415
+2222,Deshapran Sashmal Road,primary,28.5,Moderate Stress,9,22.49287055,88.34548955
+169,NH16,trunk,28.4,Moderate Stress,5,22.5941551,88.22423086666667
+24,Raja Subodh Chandra Mullick Road,primary,28.4,Moderate Stress,19,22.503008450000003,88.3677094
+2746,Raja Subodh Chandra Mullick Road,primary,28.3,Moderate Stress,19,22.5032507,88.36772035
+2885,Deshapran Sashmal Road,primary,28.1,Moderate Stress,8,22.49310375,88.34517844999999
+2747,Raja Subodh Chandra Mullick Road,primary,28.1,Moderate Stress,18,22.5033843,88.3676449
+721,Unnamed Primary,primary,28.1,Moderate Stress,6,22.61925085,88.4635349
+1567,Unnamed Primary,primary,28.0,Moderate Stress,16,22.656162899999998,88.3198902
+1565,SH2,primary,27.9,Moderate Stress,16,22.6563058,88.31948464999999
+2932,Raja Subodh Chandra Mullick Road,primary,27.8,Moderate Stress,20,22.503135049999997,88.36778244999999
+1814,Raja Subodh Chandra Mullick Road,primary,27.8,Moderate Stress,20,22.5030411,88.3678296
+873,Satyen Bose Road,secondary,27.7,Moderate Stress,3,22.56547982727273,88.23994336363637
+672,Deshapran Sashmal Road,primary,27.7,Moderate Stress,9,22.4939554,88.34551479999999
+646,Unnamed Secondary,secondary,27.6,Moderate Stress,1,22.420537500000002,88.260981425
+2351,Unnamed Primary,primary,27.6,Moderate Stress,5,22.58985175,88.36354885
+1838,Diamond Harbour Road,trunk,27.6,Moderate Stress,8,22.459881566666667,88.3061884
+2618,Kona Expressway,trunk,27.6,Moderate Stress,5,22.567734450000003,88.30871575
+1147,Ashutosh Mukhejee Road,primary,27.6,Moderate Stress,6,22.53892425,88.34672789999999
+3225,Shakespeare Sarani,secondary,27.5,Moderate Stress,8,22.54581735,88.3484292
+3306,Surendra Nath Bannerjee Road,secondary,27.4,Moderate Stress,5,22.5614196,88.3584656
+3191,Lake Gardens Flyover,secondary,27.4,Moderate Stress,7,22.50922865,88.35384755
+1639,Chetla Road,secondary,27.4,Moderate Stress,4,22.5096549,88.33945034999999
+197,Belilious Road,secondary,27.4,Moderate Stress,7,22.592019928571425,88.32467754285715
+2037,Acharya Prafulla Chandra Bose Road,primary,27.3,Moderate Stress,29,22.59798185,88.3744669
+239,State Highway 1,primary,27.3,Moderate Stress,29,22.5980334,88.3745439
+319,NH12,motorway,27.2,Moderate Stress,18,22.65662875,88.3172744
+322,SH2,primary,27.2,Moderate Stress,17,22.6561624,88.31964995000001
+795,Basanti Highway,primary,27.2,Moderate Stress,1,22.51008895714286,88.5112107142857
+328,SH2,primary,27.1,Moderate Stress,18,22.6559824,88.3193901
+1354,Unnamed Secondary,secondary,27.1,Moderate Stress,6,22.5989602,88.41246455
+2234,Circus Avenue,primary,27.1,Moderate Stress,10,22.54108705,88.35915525
+1426,Kazi Nazrul Islam Avenue,primary,27.0,Moderate Stress,8,22.61343805,88.42963895
+2886,Kona Expressway,trunk,26.8,Moderate Stress,6,22.5677903,88.30893895
+181,Bondel Road Flyover,secondary,26.8,Moderate Stress,3,22.53002015,88.37246035
+2920,Acharya Jagadish Chandra Bose Flyover,primary,26.8,Moderate Stress,11,22.5412357,88.3609575
+3192,Lake Gardens Flyover,secondary,26.8,Moderate Stress,8,22.50929825,88.3537887
+2724,Satyen Bose Road,secondary,26.7,Moderate Stress,2,22.5605654,88.22905475
+3050,Sarat Bose Road,secondary,26.7,Moderate Stress,13,22.52518565,88.35253285
+1716,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,26.7,Moderate Stress,8,22.5022894,88.38676445
+2322,Unnamed Secondary,secondary,26.6,Moderate Stress,9,22.50933675,88.35401445
+1629,Unnamed Primary,primary,26.5,Moderate Stress,9,22.59103725,88.39326495
+60,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,26.5,Moderate Stress,10,22.5032638,88.3686717
+861,Street Number 13,secondary,26.5,Moderate Stress,7,22.58113435,88.4251661
+2709,Jawaharlal Nehru Road,primary,26.5,Moderate Stress,8,22.54410025,88.34761710000001
+3273,NH12,trunk,26.4,Moderate Stress,6,22.56763505,88.3092147
+1520,Jessore Road,primary,26.4,Moderate Stress,7,22.611349150000002,88.4098009
+1518,Jessore Road,primary,26.4,Moderate Stress,7,22.6112857,88.40982705
+2323,Baroj Road,secondary,26.4,Moderate Stress,9,22.509410199999998,88.35390515
+624,Don Bosco Circle,secondary,26.4,Moderate Stress,12,22.5448648,88.37049745
+527,Unnamed Secondary,secondary,26.3,Moderate Stress,6,22.598913250000003,88.41241975
+3126,Council House Street,secondary,26.3,Moderate Stress,5,22.57176295,88.34774114999999
+329,SH2,primary,26.3,Moderate Stress,15,22.656580849999997,88.3186498
+651,Deshapran Sashmal Road,primary,26.3,Moderate Stress,9,22.505833,88.3453979
+650,Deshapran Sashmal Road,primary,26.3,Moderate Stress,9,22.5059344,88.34525535
+1808,Unnamed Secondary,secondary,26.3,Moderate Stress,5,22.5717723,88.34766139999999
+528,Unnamed Secondary,secondary,26.2,Moderate Stress,6,22.59881085,88.41243395000001
+1588,Unnamed Primary,primary,26.1,Moderate Stress,7,22.5410144,88.3589612
+1489,Unnamed Secondary,secondary,26.0,Moderate Stress,4,22.4792982625,88.4431738625
+1862,Don Bosco Circle,secondary,25.9,Moderate Stress,14,22.54495185,88.3705802
+1640,Chetla Road,secondary,25.9,Moderate Stress,2,22.509407,88.34032205
+1244,Strand Road,secondary,25.9,Moderate Stress,4,22.586682600000003,88.3515704
+623,Darga Road,secondary,25.8,Moderate Stress,12,22.54474405,88.37060805
+3264,Kidderpore Road,secondary,25.8,Moderate Stress,3,22.5460901,88.33318080000001
+718,Unnamed Primary,primary,25.8,Moderate Stress,9,22.61943825,88.46441924999999
+1860,Don Bosco Circle,secondary,25.8,Moderate Stress,12,22.5448285,88.37038885
+3359,Unnamed Trunk,trunk,25.8,Moderate Stress,2,22.684251500000002,88.4171948
+3184,Unnamed Secondary,secondary,25.7,Moderate Stress,4,22.594803475000003,88.224648725
+1496,Unnamed Secondary,secondary,25.6,Moderate Stress,3,22.4432754,88.2842684
+1523,Unnamed Secondary,secondary,25.6,Moderate Stress,3,22.4630257,88.3071175
+1285,SH2,primary,25.6,Moderate Stress,5,22.65229085,88.346349
+1861,Don Bosco Circle,secondary,25.6,Moderate Stress,14,22.544919450000002,88.37034975
+159,Unnamed Primary,primary,25.6,Moderate Stress,5,22.65229085,88.346349
+2681,Lake Gardens Road,secondary,25.5,Moderate Stress,11,22.509598699999998,88.35395475
+995,Taratala Road,secondary,25.4,Moderate Stress,13,22.514120300000002,88.31420975
+628,Darga Road,secondary,25.4,Moderate Stress,12,22.544697550000002,88.3705205
+2678,Unnamed Secondary,secondary,25.4,Moderate Stress,11,22.5095641,88.35407065000001
+2518,Circus Avenue,primary,25.3,Moderate Stress,19,22.541296766666665,88.36098273333334
+994,Unnamed Secondary,secondary,25.3,Moderate Stress,14,22.514159,88.31421990000001
+1087,Circus Avenue,primary,25.2,Moderate Stress,18,22.541140166666665,88.3609874
+701,Unnamed Primary,primary,25.1,Moderate Stress,6,22.523826800000002,88.3970391
+1682,Acharya Jagadish Chandra Bose Road,primary,25.1,Moderate Stress,8,22.5417379,88.35934655
+755,Unnamed Primary,primary,24.9,Low Stress,8,22.61901225,88.46420935
+1713,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,24.8,Low Stress,10,22.50240595,88.3869733
+636,Eastern Metropolitan Bypass,primary,24.8,Low Stress,14,22.51377115,88.4015996
+1864,Don Bosco Circle,secondary,24.7,Low Stress,13,22.5450145,88.37034345000001
+87,Unnamed Secondary,secondary,24.6,Low Stress,4,22.58739925,88.3510002
+1079,Unnamed Secondary,secondary,24.5,Low Stress,3,22.5255351,88.3958066
+2090,Garia Main Road,primary,24.4,Low Stress,5,22.464031,88.37943665
+621,CIT Road (Dr. Sundari Mohan Avenue),secondary,24.4,Low Stress,13,22.5452015,88.370407
+50,Garia Main Road,primary,24.4,Low Stress,5,22.464002,88.37936945
+2468,Garia Main Road,primary,24.4,Low Stress,9,22.465564399999998,88.3782751
+3018,NH12,trunk,24.3,Low Stress,4,22.66698685,88.4447131
+2960,Durgapur Expressway,trunk,24.3,Low Stress,7,22.68089665,88.29698644999999
+39,Eastern Metropolitan Bypass,primary,24.2,Low Stress,14,22.5138141,88.4018299
+49,Garia Main Road,primary,24.0,Low Stress,10,22.4648663,88.37881515000001
+1392,Garia Main Road,primary,24.0,Low Stress,10,22.4649,88.37886775
+627,CIT Road (Dr. Sundari Mohan Avenue),secondary,23.9,Low Stress,13,22.5451689,88.37054675
+2791,Eastern Metropolitan Bypass,primary,23.9,Low Stress,4,22.523398450000002,88.3970195
+171,Judges Court Road,trunk,23.8,Low Stress,6,22.52709265,88.3261123
+48,Sonarpur-Chakberia Road,secondary,23.5,Low Stress,4,22.43407475,88.46067785
+1544,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,23.4,Low Stress,4,22.50233385,88.38947870000001
+1863,Don Bosco Circle,secondary,23.4,Low Stress,13,22.5450106,88.3704653
+2446,Garia Main Road,primary,23.2,Low Stress,26,22.50367505,88.36741624999999
+3034,Shakespeare Sarani,secondary,23.1,Low Stress,7,22.5445926,88.35701775000001
+2235,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,23.0,Low Stress,5,22.50241385,88.3905232
+2463,Unnamed Primary,primary,23.0,Low Stress,7,22.465560500000002,88.378346
+1466,Radha Gobinda Kar Road,primary,22.8,Low Stress,8,22.604382049999998,88.38142730000001
+531,Street Number 13,secondary,22.8,Low Stress,9,22.58106975,88.4250764
+2665,Jawaharlal Nehru Road,primary,22.7,Low Stress,6,22.5459537,88.3479552
+887,T.N. Mukherjee Road,secondary,22.5,Low Stress,3,22.681773833333335,88.28281973333333
+941,Acharya Jagadish Chandra Bose Road,primary,22.5,Low Stress,16,22.54251505,88.3598231
+2639,Unnamed Secondary,secondary,22.5,Low Stress,7,22.50330295,88.3450985
+2638,Unnamed Secondary,secondary,22.5,Low Stress,7,22.5032924,88.34521029999999
+2664,Shakespeare Sarani,secondary,22.5,Low Stress,6,22.5458893,88.34791795000001
+2107,Nimtala Ghat Street,secondary,22.5,Low Stress,2,22.5922779,88.35661569999999
+1543,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,22.4,Low Stress,4,22.50247185,88.38991075
+1739,Unnamed Secondary,secondary,22.4,Low Stress,7,22.503298,88.34515065
+540,Garia Main Road,primary,22.3,Low Stress,1,22.395914609090912,88.42049634545455
+1437,Bondel Road Flyover,secondary,22.3,Low Stress,3,22.52874005,88.37507645
+983,NH16,trunk,22.2,Low Stress,9,22.6005939,88.23222905
+2808,BK Pal Avenue,secondary,22.2,Low Stress,4,22.59486605,88.35838605000001
+982,NH16,trunk,22.2,Low Stress,9,22.600484299999998,88.232276
+340,Madhusudan Banerjee Road,primary,22.1,Low Stress,7,22.660504033333336,88.4375197
+1996,Unnamed Primary,primary,22.1,Low Stress,8,22.618977700000002,88.4648459
+2909,Grand Trunk Road,primary,22.1,Low Stress,2,22.5919953,88.3381157
+3044,Unnamed Primary,primary,22.0,Low Stress,6,22.61919985,88.4648866
+2465,Garia Main Road,primary,21.9,Low Stress,7,22.4656101,88.37832595
+184,Unnamed Secondary,secondary,21.8,Low Stress,3,22.52881345,88.37528735000001
+3043,Unnamed Primary,primary,21.8,Low Stress,6,22.61924645,88.465225
+3195,Garden Reach Flyover,secondary,21.8,Low Stress,5,22.535043199999997,88.29568445
+3196,Garden Reach Flyover,secondary,21.8,Low Stress,5,22.5350243,88.29576879999999
+2743,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,21.8,Low Stress,2,22.50347505,88.36940455
+2028,BK Pal Avenue,secondary,21.6,Low Stress,3,22.593506050000002,88.35689325
+1879,State Highway 1,primary,21.6,Low Stress,16,22.60183775,88.37369295
+981,NH16,trunk,21.6,Low Stress,8,22.604857625,88.245462725
+1976,Unnamed Secondary,secondary,21.6,Low Stress,7,22.462723850000003,88.37989525
+1555,Unnamed Secondary,secondary,21.5,Low Stress,3,22.675280100000002,88.30966945
+1997,Unnamed Primary,primary,21.5,Low Stress,8,22.61900765,88.46526275
+6,Suhrawardy Avenue,secondary,21.4,Low Stress,15,22.544328,88.368999
+2089,Garia Main Road,primary,21.3,Low Stress,11,22.4632894,88.37971825
+1747,State Highway 1,primary,21.3,Low Stress,16,22.6018959,88.3735643
+2806,Strand Road,secondary,21.2,Low Stress,4,22.58824955,88.35201705
+1635,Alipore Road,trunk,21.2,Low Stress,5,22.525262050000002,88.33086835
+2052,Garia Main Road,primary,21.1,Low Stress,8,22.458508950000002,88.38365055
+1405,State Highway 1,primary,21.1,Low Stress,16,22.60180335,88.37365220000001
+1807,Unnamed Secondary,secondary,21.0,Low Stress,6,22.5730353,88.34807475
+1880,State Highway 1,primary,21.0,Low Stress,16,22.60188145,88.3736913
+770,Garia Main Road,primary,20.9,Low Stress,9,22.46326165,88.3796462
+720,Unnamed Primary,primary,20.8,Low Stress,4,22.6186039,88.46452095000001
+1208,Unnamed Secondary,secondary,20.8,Low Stress,5,22.60112295,88.23326155
+3061,Suhrawardy Avenue,secondary,20.8,Low Stress,16,22.544497800000002,88.36908299999999
+3329,Biswa Bangla Sarani,primary,20.8,Low Stress,20,22.6235152,88.44105185000001
+1881,State Highway 1,primary,20.7,Low Stress,16,22.601915050000002,88.37367705
+1758,State Highway 1,primary,20.7,Low Stress,16,22.60182375,88.37355629999999
+1444,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,20.7,Low Stress,9,22.5038615,88.39766223333334
+1477,Boral Main Road,secondary,20.7,Low Stress,10,22.46217815,88.3794619
+1763,State Highway 1,primary,20.7,Low Stress,16,22.601787950000002,88.37360565
+1878,State Highway 1,primary,20.6,Low Stress,16,22.601792,88.37358605
+1391,Garia Main Road,primary,20.6,Low Stress,7,22.46268215,88.37993365
+3056,Biswa Bangla Sarani,primary,20.6,Low Stress,20,22.6233965,88.44125295
+1692,Council House Street,secondary,20.5,Low Stress,4,22.57021085,88.347106
+377,Shyama Prasad Mukherjee Road,primary,20.5,Low Stress,16,22.526467033333333,88.34601543333333
+3125,Council House Street,secondary,20.5,Low Stress,4,22.570217,88.34715695
+1150,Shyama Prasad Mukherjee Road,primary,20.5,Low Stress,16,22.526435000000003,88.34612793333334
+2290,Chinar Park,primary,20.4,Low Stress,19,22.6236525,88.44095379999999
+1995,Unnamed Primary,primary,20.4,Low Stress,6,22.618891650000002,88.46461135
+2031,Chinar Park,primary,20.4,Low Stress,19,22.62359315,88.44104595
+2567,Rash Behari Avenue,primary,20.4,Low Stress,9,22.51949385,88.3642499
+1491,Unnamed Secondary,secondary,20.4,Low Stress,2,22.397347994444445,88.36909618333333
+812,Rajarhat Road,primary,20.3,Low Stress,19,22.6237219,88.4410397
+3234,NH12,trunk,20.3,Low Stress,7,22.54147185,88.33341490000001
+980,NH16,trunk,20.3,Low Stress,8,22.604766025,88.245145875
+1991,SH3,primary,20.3,Low Stress,19,22.623662250000002,88.44113625
+1294,SH3,primary,20.3,Low Stress,19,22.62352705,88.44096405
+2924,NH12,trunk,20.3,Low Stress,7,22.5413692,88.3335996
+3235,NH12,trunk,20.3,Low Stress,7,22.541349150000002,88.3333478
+2047,State Highway 1,primary,20.3,Low Stress,16,22.6019306,88.3736333
+1284,SH2,primary,20.2,Low Stress,3,22.65200865,88.34682375
+1934,Rash Behari Avenue,primary,20.2,Low Stress,9,22.5193742,88.3642807
+2242,NH12,trunk,20.2,Low Stress,7,22.54125135,88.33352819999999
+2200,Bidhan Sarani,primary,20.1,Low Stress,17,22.60238215,88.37359285
+1390,Garia Main Road,primary,20.1,Low Stress,7,22.4626741,88.37989529999999
+3058,Rajarhat Road,primary,20.1,Low Stress,18,22.62374325,88.44124070000001
+1634,Unnamed Trunk,trunk,20.0,Low Stress,5,22.5253598,88.33060465
+825,Unnamed Primary,primary,20.0,Low Stress,4,22.601257649999997,88.32057866666666
+93,NH12,trunk,19.9,Low Stress,7,22.5675488,88.310228
+1445,Kalikapur Road (Prince Anwar Shah Bypass Connector),secondary,19.8,Low Stress,13,22.503754033333333,88.3977059
+1141,Jawaharlal Nehru Road,primary,19.8,Low Stress,10,22.54684235,88.34808645
+3330,Biswa Bangla Sarani,primary,19.7,Low Stress,19,22.6237184,88.44096655
+2396,Lansdowne Road (Sarat Bose Road),secondary,19.7,Low Stress,6,22.5259084,88.3525171
+2292,Chinar Park,primary,19.6,Low Stress,19,22.62366485,88.44104899999999
+1064,Judges Court Road,trunk,19.6,Low Stress,7,22.52596605,88.3293364
+2293,Chinar Park,primary,19.5,Low Stress,19,22.6235808,88.44095075
+2399,Sarat Bose Road,secondary,19.5,Low Stress,6,22.526229100000002,88.35261675000001
+515,Unnamed Secondary,secondary,19.3,Low Stress,12,22.570888099999998,88.4260511
+1532,Eastern Metropolitan Bypass,primary,19.3,Low Stress,2,22.43453685,88.3952701
+3298,Unnamed Secondary,secondary,19.3,Low Stress,12,22.5709247,88.4261357
+1906,Unnamed Secondary,secondary,19.3,Low Stress,12,22.570863250000002,88.42610225
+1289,Judges Court Road,trunk,19.2,Low Stress,3,22.52690055,88.32713515
+777,Rash Behari Avenue,primary,19.1,Low Stress,10,22.5187271,88.35993775
+1175,Eastern Metropolitan Bypass,primary,19.1,Low Stress,2,22.43439035,88.3949886
+1250,BBD Bag North,secondary,19.1,Low Stress,3,22.573618600000003,88.348333
+1533,Eastern Metropolitan Bypass,primary,18.9,Low Stress,2,22.43446835,88.39513930000001
+1143,Jawaharlal Nehru Road,primary,18.8,Low Stress,6,22.5478267,88.34826580000001
+3054,Rajarhat Main Road,primary,18.7,Low Stress,18,22.6234398,88.44086300000001
+2566,Rash Behari Avenue,primary,18.7,Low Stress,6,22.5190437,88.36246165
+45,SH15,primary,18.7,Low Stress,2,22.703112075,88.24435663125
+2370,Rash Behari Avenue,primary,18.7,Low Stress,5,22.518060400000003,88.3569131
+2371,Rash Behari Avenue,primary,18.7,Low Stress,5,22.5182041,88.35687825
+1209,Unnamed Secondary,secondary,18.6,Low Stress,6,22.60085775,88.2324618
+2294,Rajarhat Road,primary,18.6,Low Stress,18,22.623587,88.44087114999999
+1554,Unnamed Secondary,secondary,18.5,Low Stress,2,22.67610085,88.30650885
+629,Rash Behari Avenue,primary,18.5,Low Stress,6,22.51852735,88.35950629999999
+882,Baruipur-Champahati Road,secondary,18.4,Low Stress,2,22.393229124999998,88.48618655
+1826,Ruby Crossing,primary,18.3,Low Stress,12,22.5133626,88.4019319
+2680,Lake Gardens Road,secondary,18.3,Low Stress,8,22.509909399999998,88.35395650000001
+1225,Rishi Bankim Chandra Road,primary,18.2,Low Stress,5,22.5826944,88.3348033
+1827,Ruby Crossing,primary,18.2,Low Stress,12,22.51353765,88.40159865
+729,Jessore Road,trunk,18.2,Low Stress,7,22.6568099,88.44034500000001
+3301,Unnamed Secondary,secondary,18.0,Low Stress,12,22.57091775,88.42610160000001
+3297,Unnamed Secondary,secondary,18.0,Low Stress,12,22.570855899999998,88.42600279999999
+1828,Ruby Crossing,primary,18.0,Low Stress,12,22.513417150000002,88.40159270000001
+3120,Acharya Jagadish Chandra Bose Road,primary,18.0,Low Stress,2,22.54277945,88.35989135
+3299,Unnamed Secondary,secondary,18.0,Low Stress,12,22.5708336,88.42605175
+462,Unnamed Secondary,secondary,18.0,Low Stress,12,22.570876300000002,88.4259576
+3047,Baburam Ghosh Road,secondary,17.9,Low Stress,10,22.4922882,88.34489310000001
+979,Eastern Metropolitan Bypass,primary,17.9,Low Stress,7,22.403727925,88.4131769875
+155,Vivekananda Setu,primary,17.9,Low Stress,5,22.6530636,88.35404654999999
+1799,Baburam Ghosh Road,secondary,17.9,Low Stress,10,22.4922093,88.34497565000001
+2679,Lake Gardens Road,secondary,17.9,Low Stress,7,22.509920549999997,88.35405775000001
+1096,Ruby Crossing,primary,17.8,Low Stress,12,22.51347745,88.40193515
+454,Eastern Metropolitan Bypass,primary,17.8,Low Stress,8,22.5531311,88.40864506666667
+2319,Street Number 13,secondary,17.7,Low Stress,10,22.57859715,88.42679175
+2659,Biswa Bangla Sarani,primary,17.7,Low Stress,7,22.617919649999997,88.4650798
+140,Unnamed Secondary,secondary,17.6,Low Stress,8,22.5034102,88.3437691
+638,Unnamed Primary,primary,17.6,Low Stress,18,22.59047535,88.3932816
+1762,Ruby Crossing,primary,17.6,Low Stress,12,22.51329435,88.40178215
+1300,Ruby Crossing,primary,17.4,Low Stress,12,22.51329705,88.40162915
+920,Ruby Crossing,primary,17.4,Low Stress,12,22.51355065,88.4017655
+152,SH2,primary,17.3,Low Stress,9,22.65261035,88.34724700000001
+2569,Rash Behari Avenue,primary,17.3,Low Stress,7,22.5191309,88.36304630000001
+2568,Rash Behari Avenue,primary,17.3,Low Stress,7,22.519256249999998,88.3630268
+3188,Unnamed Secondary,secondary,17.3,Low Stress,2,22.6014847,88.3788534
+2570,Rash Behari Avenue,primary,17.2,Low Stress,7,22.51929885,88.36326389999999
+2571,Rash Behari Avenue,primary,17.1,Low Stress,7,22.519170250000002,88.36328355
+324,SH2,primary,16.7,Low Stress,4,22.655722039999997,88.31909842
+1754,Shyama Prasad Mukherjee Road,primary,16.6,Low Stress,15,22.52388935,88.34642704999999
+789,Unnamed Primary,primary,16.5,Low Stress,14,22.5904883,88.39314730000001
+3033,Acharya Jagadish Chandra Bose Road,primary,16.4,Low Stress,7,22.54363285,88.36024595
+2670,Unnamed Secondary,secondary,16.1,Low Stress,3,22.6078671,88.47741264999999
+2023,Acharya Jagadish Chandra Bose Road,primary,16.1,Low Stress,11,22.54541755,88.36092385
+3032,Acharya Jagadish Chandra Bose Road,primary,16.1,Low Stress,11,22.5453915,88.3610159
+2126,Hazra Road,secondary,16.0,Low Stress,16,22.52360995,88.3460565
+2447,Raja Subodh Chandra Mullick Road,primary,15.9,Low Stress,16,22.50386765,88.36743655000001
+2513,Rash Behari Avenue,primary,15.8,Low Stress,7,22.518118,88.35640805
+3351,Kalyani Expressway,motorway,15.8,Low Stress,7,22.6912657,88.41892895000001
+2368,Rash Behari Avenue,primary,15.8,Low Stress,7,22.517979,88.3564374
+31,Belvedere Road,trunk,15.7,Low Stress,5,22.533939933333333,88.33234936666668
+1727,Alipore Road,trunk,15.7,Low Stress,5,22.5338769,88.33243303333334
+3035,Shakespeare Sarani,secondary,15.7,Low Stress,6,22.544090949999998,88.36049265
+816,Unnamed Secondary,secondary,15.6,Low Stress,4,22.6076797,88.4766079
+2261,Unnamed Secondary,secondary,15.6,Low Stress,18,22.58950935,88.394689
+393,Unnamed Secondary,secondary,15.5,Low Stress,18,22.5896065,88.39473035
+1837,Unnamed Secondary,secondary,15.4,Low Stress,7,22.50914995,88.33283700000001
+498,Unnamed Primary,primary,15.3,Low Stress,4,22.581435050000003,88.4489647
+1162,Unnamed Secondary,secondary,15.3,Low Stress,3,22.60791415,88.4773999
+2240,Alipore Road,secondary,15.3,Low Stress,9,22.509450049999998,88.33289740000001
+2867,Raja Subodh Chandra Mullick Road,primary,15.3,Low Stress,8,22.504309,88.36726045
+908,Alipore Road,secondary,15.2,Low Stress,9,22.50942995,88.33283750000001
+453,Eastern Metropolitan Bypass,primary,15.2,Low Stress,4,22.553263766666664,88.40885866666667
+3353,Unnamed Motorway,motorway,15.1,Low Stress,15,22.68797975,88.41833600000001
+1167,Unnamed Secondary,secondary,15.1,Low Stress,2,22.6072971,88.47533544999999
+3349,Kalyani Expressway,motorway,15.0,Low Stress,6,22.69128755,88.4187996
+461,Unnamed Secondary,secondary,15.0,Low Stress,13,22.571686800000002,88.42441615
+2303,Hospital Road,secondary,14.9,Low Stress,4,22.53331905,88.3373888
+909,Unnamed Secondary,secondary,14.8,Low Stress,7,22.509042,88.33300165
+3266,Kidderporre Road,secondary,14.8,Low Stress,1,22.5466426,88.33268283333332
+3356,Unnamed Motorway,motorway,14.7,Low Stress,14,22.688001800000002,88.41821669999999
+464,Street Number 13,secondary,14.7,Low Stress,11,22.57946105,88.4261889
+3357,Kalyani Expressway,motorway,14.7,Low Stress,7,22.6893953,88.4186622
+1836,Unnamed Secondary,secondary,14.7,Low Stress,7,22.5091878,88.332873
+463,Street Number 13,secondary,14.7,Low Stress,11,22.579524,88.42626905
+2452,Raja Subodh Chandra Mullick Road,primary,14.6,Low Stress,10,22.50469765,88.36719554999999
+3091,Jessore Road,primary,14.5,Low Stress,6,22.6112587,88.40943535
+2451,Raja Subodh Chandra Mullick Road,primary,14.5,Low Stress,10,22.504530600000002,88.3672138
+2448,Garia Main Road,primary,14.5,Low Stress,10,22.50437495,88.3671248
+2449,Raja Subodh Chandra Mullick Road,primary,14.5,Low Stress,10,22.504399550000002,88.36724140000001
+2450,Garia Main Road,primary,14.5,Low Stress,10,22.5045286,88.3670966
+1519,Jessore Road,primary,14.5,Low Stress,6,22.61120465,88.40921689999999
+3090,Radha Gobinda Kar Road,primary,14.5,Low Stress,6,22.6111954,88.40945435
+2866,Raja Subodh Chandra Mullick Road,primary,14.4,Low Stress,7,22.504821200000002,88.3671903
+1835,Unnamed Secondary,secondary,14.4,Low Stress,7,22.5091955,88.33290695
+3352,Kalyani Expressway,motorway,14.3,Low Stress,9,22.686395,88.4180251
+3350,Kalyani Expressway,motorway,14.3,Low Stress,9,22.68642405,88.4179081
+2262,Unnamed Primary,primary,14.1,Low Stress,10,22.5897531,88.39304824999999
+2230,CIT Road,primary,14.0,Low Stress,10,22.589858999999997,88.39322265000001
+1998,Unnamed Primary,primary,14.0,Low Stress,10,22.58988725,88.3930821
+2224,Unnamed Primary,primary,14.0,Low Stress,4,22.5818255,88.4527352
+2515,Rash Behari Avenue,primary,13.7,Low Stress,5,22.5180081,88.35578315000001
+953,Debendra Lal Khan Road,secondary,13.7,Low Stress,5,22.53349155,88.33749825000001
+2229,Unnamed Secondary,secondary,13.7,Low Stress,10,22.589819849999998,88.3931408
+669,Unnamed Secondary,secondary,13.7,Low Stress,10,22.5899264,88.39316395
+97,Rani Rashmoni Avenue,secondary,13.7,Low Stress,8,22.564280150000002,88.34851595
+2514,Rash Behari Avenue,primary,13.7,Low Stress,5,22.51787495,88.35580465000001
+820,Unnamed Primary,primary,13.7,Low Stress,6,22.581330100000002,88.44953395
+16,Esplanade Row East,secondary,13.6,Low Stress,6,22.5659895,88.3495264
+713,Eastern Metropolitan Bypass,primary,13.5,Low Stress,8,22.43397952,88.39629782
+1102,Eastern Metropolitan Bypass,primary,13.5,Low Stress,8,22.434007819999998,88.39676778
+466,Street Number 13,secondary,13.4,Low Stress,10,22.5793067,88.42642105
+758,Street Number 13,secondary,13.4,Low Stress,10,22.579250700000003,88.42632465
+1657,Unnamed Secondary,secondary,13.4,Low Stress,9,22.5641514,88.34852315
+1033,Eastern Metropolitan Bypass,primary,13.1,Low Stress,5,22.53222735,88.39594845
+574,Unnamed Primary,primary,13.1,Low Stress,5,22.532150299999998,88.39604564999999
+442,Eastern Metropolitan Bypass,primary,13.0,Low Stress,5,22.554665800000002,88.41109435
+657,Eastern Metropolitan Bypass,primary,13.0,Low Stress,16,22.5109197,88.4017701
+656,Eastern Metropolitan Bypass,primary,12.9,Low Stress,16,22.511061233333333,88.40164636666668
+892,Grand Trunk Road,primary,12.9,Low Stress,5,22.652866600000003,88.3476412
+1905,Unnamed Secondary,secondary,12.7,Low Stress,14,22.57043755,88.42717110000001
+2211,Unnamed Secondary,secondary,12.7,Low Stress,14,22.5703519,88.42712215
+809,Street Number 13,secondary,12.6,Low Stress,9,22.57915525,88.42652530000001
+1164,Unnamed Primary,primary,12.3,Low Stress,5,22.609807500000002,88.47440230000001
+1165,Unnamed Primary,primary,12.3,Low Stress,5,22.6097971,88.47450735000001
+756,Salt Lake Bypass,primary,12.2,Low Stress,9,22.57923745,88.426402
+954,Debendra Lal Khan Road,secondary,12.0,Low Stress,6,22.53313585,88.33686255
+2174,Biswa Bangla Sarani,primary,11.9,Low Stress,7,22.5814855,88.4548733
+806,Biswa Bangla Sarani,primary,11.9,Low Stress,7,22.58163675,88.4548273
+1569,Unnamed Trunk,trunk,11.9,Low Stress,10,22.685631700000002,88.4175742
+652,Unnamed Primary,primary,11.8,Low Stress,5,22.50841965,88.40161365
+655,Unnamed Primary,primary,11.8,Low Stress,5,22.50845115,88.40142800000001
+2302,Unnamed Secondary,secondary,11.8,Low Stress,6,22.533114599999998,88.3369314
+3364,Unnamed Trunk,trunk,11.5,Low Stress,7,22.688430150000002,88.4185338
+2170,Radha Gobinda Kar Road,primary,11.3,Low Stress,6,22.609345400000002,88.4006121
+821,Basanti Highway,primary,11.2,Low Stress,6,22.534400566666665,88.40084913333334
+1614,Debendra Lal Khan Road,secondary,10.9,Low Stress,5,22.53295955,88.33651225
+150,Grand Trunk Road,primary,10.9,Low Stress,1,22.702933189655177,88.35311081034483
+3358,Unnamed Trunk,trunk,10.5,Low Stress,9,22.68864215,88.41824005000001
+3363,Unnamed Trunk,trunk,10.5,Low Stress,7,22.689209249999998,88.41868109999999
+3361,Unnamed Trunk,trunk,10.5,Low Stress,11,22.687024100000002,88.4182528
+1344,Unnamed Primary,primary,10.5,Low Stress,8,22.653193433333332,88.34791546666668
+1568,Unnamed Trunk,trunk,10.5,Low Stress,11,22.68719435,88.41794965
+3304,Salt Lake Bypass,primary,10.4,Low Stress,2,22.5799362,88.4275896
+832,Grand Trunk Road,primary,10.2,Low Stress,6,22.6535337,88.34760605
+1168,Unnamed Primary,primary,10.0,Low Stress,5,22.6072037,88.47542375
+3365,Unnamed Trunk,trunk,9.9,Low Stress,10,22.68566465,88.41793725
+440,Eastern Metropolitan Bypass,primary,9.8,Low Stress,8,22.5549386,88.411429
+432,Eastern Metropolitan Bypass,primary,9.7,Low Stress,6,22.555337,88.41165885000001
+759,Eastern Metropolitan Bypass,primary,9.7,Low Stress,6,22.55532315,88.4116937
+451,Unnamed Primary,primary,9.6,Low Stress,9,22.5791037,88.4263126
+449,Salt Lake Bypass,primary,9.6,Low Stress,9,22.579037999999997,88.4263488
+30,Reformatry Road,secondary,9.5,Low Stress,8,22.5332617,88.3356713
+3303,Salt Lake Bypass,primary,9.4,Low Stress,11,22.579578050000002,88.42698275000001
+805,Salt Lake Bypass,primary,9.1,Low Stress,4,22.580595000000002,88.42869345
+439,Eastern Metropolitan Bypass,primary,8.1,Low Stress,8,22.55604115,88.4120358
+438,Eastern Metropolitan Bypass,primary,8.1,Low Stress,8,22.55602715,88.41216650000001
+2908,Eastern Metropolitan Bypass,primary,8.0,Low Stress,4,22.5565237,88.41228244999999
+334,SH2,primary,7.8,Low Stress,10,22.65651895,88.3171308
+436,Eastern Metropolitan Bypass,primary,7.2,Low Stress,17,22.55713455,88.4118919
+2752,Eastern Metropolitan Bypass,primary,6.3,Low Stress,10,22.5586745,88.4108598
+3327,Eastern Metropolitan Bypass,primary,6.3,Low Stress,11,22.55853745,88.4109825
+333,SH2,primary,5.7,Low Stress,8,22.65710815,88.31659665000001

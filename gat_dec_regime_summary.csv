@@ -1,0 +1,7 @@
+gat_cluster_id,segments,mean_stress,mean_risk,mean_degree,top_roads,gat_regime
+2,619,49.6,0.517,8.9,"Acharya Jagadish Chandra Bose Road, Sarat Bose Road, Chowringhee Road",Regime 1: Critical Arterial Spine
+1,810,38.0,0.354,8.91,"SH2, Grand Trunk Road, Barrackpore Trunk Road",Regime 2: High-Stress Core Corridors
+5,91,32.7,0.347,7.62,"Belghoria Expressway, Kalyani Expressway, NH12",Regime 3: Peak-Surge Connectors
+4,865,32.3,0.296,7.36,"Lansdowne Road (Sarat Bose Road), Street Number 13, Kalikapur Road (Prince Anwar Shah Bypass Connector)",Regime 4: Moderate Urban Feeders
+3,640,27.5,0.26,8.44,"Eastern Metropolitan Bypass, Rash Behari Avenue Connector, Rash Behari Avenue",Regime 5: Semi-Peripheral Links
+0,354,26.9,0.341,6.78,"NH12, Diamond Harbour Road, Kona Expressway",Regime 6: Low-Stress Outer Network
